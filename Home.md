@@ -2,7 +2,7 @@ Project: We need to develop an online service for schools that helps students an
 
 Group ID: #6
 Team members:
-* Emanuele Beozzo, 201637, emanuelebeozzo
-* Massimo Rizzoli, 202691, massimo-rizzoli
-* Samuele Bortolotti, 201647, samuelebortolotti
-* Simone Alghisi, 202077, Simone-Alghisi
+* Emanuele Beozzo, 201637, [emanuelebeozzo](https://github.com/emanuelebeozzo)
+* Massimo Rizzoli, 202691, [massimo-rizzoli](https://github.com/massimo-rizzoli)
+* Samuele Bortolotti, 201647, [samuelebortolotti](https://github.com/samuelebortolotti)
+* Simone Alghisi, 202077, [Simone-Alghisi](https://github.com/Simone-Alghisi)
