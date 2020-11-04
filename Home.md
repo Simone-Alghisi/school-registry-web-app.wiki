@@ -9,4 +9,12 @@ Team members:
 
 Link to the repo: https://github.com/Simone-Alghisi/projectSe2group06
 
-Link to sprint backlog: 
+Link to sprint backlog:
+
+Definition of Done:
+* Code is adequately commented
+* Code is tested with test cases
+* Code is reviewed/tested by another member of the team
+* Documentation is written and reviewed
+* Code is committed and merged into the distributed version control system
+
