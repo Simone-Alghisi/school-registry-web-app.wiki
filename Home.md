@@ -6,3 +6,6 @@ Team members:
 * Massimo Rizzoli, 202691, [massimo-rizzoli](https://github.com/massimo-rizzoli)
 * Samuele Bortolotti, 201647, [samuelebortolotti](https://github.com/samuelebortolotti)
 * Simone Alghisi, 202077, [Simone-Alghisi](https://github.com/Simone-Alghisi)
+
+Link to the repo: https://github.com/Simone-Alghisi/projectSe2group06
+Link to sprint backlog: 
