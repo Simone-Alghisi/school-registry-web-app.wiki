@@ -8,9 +8,9 @@ Team members:
 * Samuele Bortolotti, 201647, [samuelebortolotti](https://github.com/samuelebortolotti)
 * Simone Alghisi, 202077, [Simone-Alghisi](https://github.com/Simone-Alghisi)
 
-Link to the repo: https://github.com/Simone-Alghisi/projectSe2group06
+Link to the [repo](https://github.com/Simone-Alghisi/projectSe2group06)
 
-Link to sprint backlog:https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing
+Link to [sprint backlog](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing) 
 
 Definition of Done:
 * Code is adequately commented
@@ -20,4 +20,6 @@ Definition of Done:
 * Code is committed and merged into the distributed version control system
 
 # Sprint #1
+The goal of the sprint is to implement the main feature of the secrariat in order to use them later to create, edit, and so on, users and classes of the system. This kind of decision is due to the fact that later on the usage of this methods will permit the implementation of other pages more related to other type of users (students/professors). 
 
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing) 
