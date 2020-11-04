@@ -8,4 +8,5 @@ Team members:
 * Simone Alghisi, 202077, [Simone-Alghisi](https://github.com/Simone-Alghisi)
 
 Link to the repo: https://github.com/Simone-Alghisi/projectSe2group06
+
 Link to sprint backlog: 
