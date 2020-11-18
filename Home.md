@@ -108,5 +108,5 @@ TODO define
 * `/api/v1/classes`
 
 ## Sprints
-* [Sprint #1](./Sprint1.md)
-* [Sprint #2](./Sprint2.md)
+* [[Sprint #1|Sprint1]]
+* [[Sprint #2|Sprint2]]
