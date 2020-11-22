@@ -4,9 +4,9 @@
 
 ## Links
 
-Link to the [Sprint #1 backlog spreadsheet](./Sprint2.md) 
+Link to the [[Sprint #2 backlog spreadsheet|Sprint2]]
 
-Link to the [Project board](./Sprint2.md)
+Link to the [[Project board|Sprint2]]
 
 ## Sprint
 
