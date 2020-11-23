@@ -14,7 +14,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
 
 ### Dynamics
 
-#### Daily scrum meeting
+#### Daily scrum meeting results
 
 <table>
   <thead>
@@ -128,13 +128,145 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>Insert classes UI page</td>
       <td>None</td>
     </tr>
+    <tr>
+      <td>10</td>
+      <td>Emanuele</td>
+      <td>Problem fix in API definition</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
+    <tr>
+    <tr>
+      <td rowspan='4'>12</td>
+      <td>Emanuele</td>
+      <td>Migration from In-Memory database to MongoDB <br> Defined and implemented class model <br> Added routes for class </td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>Migration from In-Memory database to MongoDB <br> Extended the user model with classes and comunications</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Migration from In-Memory database to MongoDB <br> Added the login route and the authentication procedure using access token and refresh token</td>
+      <td>Understand where to store the token in the client side wheter in cookies managed by the backend or in the session storage of the client</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Migration from In-Memory database to MongoDB <br> Definition of the GET classes API and definition of several schemas</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Samuele</td>
+      <td>Fix of the refresh token implementation</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
+    <tr>
+    <tr>
+      <td rowspan='4'>15</td>
+      <td>Emanuele</td>
+      <td>Implementation of the login user interface and the frontend script that handle it <br> Fix some tests in app.spec.ts <br> Fix test in github action by adding the Json web token's secrets</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>Implementation of the classes script in order to fetch the classes from the correct RESTful endpoint</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Api documentation for login web tokens and protected routes <br> Login controller test</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Get all classes API definition</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Massimo</td>
+      <td>Implementation of the frontend scripts in order to select the user to add to a specific class</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td rowspan='4'>17</td>
+      <td>Emanuele</td>
+      <td>Desing of the patch and delete API on classes resource <br> Implementation of the POST classes REST method <br> Correction of the location header field returned by the POST requests</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>Implementation of the frontend script to insert classes <br> General fix of this script due to a previous change in the backend</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Protect the routes with the access token and role with documentation<br> Provide a basic structure for the requests with the bearer token in the frontend script <br> Fix the test with token request <br> Home, forbidden and server error page</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Documentation of the routes and models of the resource class <br> Added the API definition GET and PATCH for the resource class given a specific id <br> Added the middlewares for the patch class routes <br> Get by id and patch by id REST methods implementation</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td rowspan='2'>18</td>
+      <td>Emanuele</td>
+      <td>Implementation of the test for POST class request, class model and header location in user.spec.ts</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>Insert class frontend script and user model fix <br> Test for Class controller for GET and getById of the class resource <br> Documentation for edit class <br> Fix insert class frontend script</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td rowspan='4'>19</td>
+      <td>Emanuele</td>
+      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script <br> PATCH all and PATCH by id test implementation for class resource</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td rowspan='2'>20</td>
+      <td>Emanuele</td>
+      <td>Fix edit class frontend script</td>
+      <td>To insert</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Fix edit class frontend script</td>
+      <td>To insert</td>
+    </tr>
   </tbody>
 </table>
 
 #### Team working
 
 We generally worked at the same time, while being in the same zoom call. We worked individually, but in this way we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for propper daily meetings.
-On more difficult tasks (usually when we started something completely new) we worked together, to better understand and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
+On more difficult tasks (usually when we started something completely new) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
 
 #### Team organization
 
@@ -145,12 +277,13 @@ That is the reason why, there were times where we used to work all together in t
 
 ### Scrum prescriptions
 
-Every work day we have done the Daily Scrum Meeting to talk about what we have done during the work day (SIKE!), what are the major problems encountered and how we managed to solve them, if possibile. 
-There were no need to do the daily scrum meeting when the team worked on the 
+There was no need for a propper daily scrum meeting, since we were working at the same time. This ment that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them.
 
-We didn't need to design a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's no a proper leader among us.
+We didn't need to design a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's not designated leader among us.
 
-No one of us have a past experience with Scrum, we 
+No one of us have a past experience with Scrum.
+
+
 
 ### Brundown chart
 
@@ -160,9 +293,13 @@ TO INSERT
 
 Check the `spec` folder in the repostitory. This folder has the same structure of lib: <br>e.g. the tests for `lib/controller/user.controller.ts` are in `spec/controller/user.controller.spec.ts`
 
+The tests are divided by functionality: <br>e.g the create part of the CRUD interface for users will have its set of tests that can be found in `spec/user.controller.spec.ts`, inside the function `describe('UserController', () => {...})` (which contains all the tests for the user controller), in `describe('#create', () => {...})`.
+Every test case is identified by `it('<brief sentence of what should happen on success>', () => {//test case implemetetion})`
+
 ## Product backlog refinement
 
-TODO
+Due to problems later explained in the section _"Sprint retrospective"_, we had to remove some user stories from the sprint backlog.
+We finished all the stories that we started during the sprint.
 
 ## Sprint demo 
 
@@ -170,4 +307,12 @@ TODO
 
 ## Sprint retrospective
 
-TODO
+Except for the documentetion and testing tasks, we underestimated the hours needed, especially for the first time of doing certain tasks (which we also did together and took more time). 
+
+Only few tasks near the end of the sprint were overestimated.
+
+When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a loo of time, due to many issues encountered during the migration and the time needed to learn how to send and retreive data from the database using mongoose.
+
+Due to these necessities we had to increase the total amount of hours for the project.
+
+We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what taks and if the task was completed/done. In addtition to that we were almost alwais in a zoom call, so we had even another way to know the tasks in progress and the relative problems.

@@ -44,6 +44,7 @@ For security reasons confidential contents are included in GitHub Secrets.
 
 ## Repository organization
 
+We focused a lot on defining a project structure in a way we can
 * `lib` contains the Typescript files for the API implementations
   * `common` contains classes and interfaces a class can extend to have default methods to implement or to use
   * `controllers` contains the classes which implement the basic behaviour of the API routes when called
