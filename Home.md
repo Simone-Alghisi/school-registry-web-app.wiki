@@ -44,7 +44,8 @@ For security reasons confidential contents are included in GitHub Secrets.
 
 ## Repository organization
 
-We focused a lot on defining a project structure in a way we can
+We focused a lot on defining a project structure in a way it is easily mantainable and modular enough for our needs.
+
 * `lib` contains the Typescript files for the API implementations
   * `common` contains classes and interfaces a class can extend to have default methods to implement or to use
   * `controllers` contains the classes which implement the basic behaviour of the API routes when called
@@ -100,7 +101,7 @@ Table: Hours per week per team member
 
 |  Lunedì  |  Martedì  |  Mercoledì  |  Giovedì  |  Venerdì  |  Sabato  |  Domenica  |
 | :------: | :------:  | :---------: | :-------: | :-------: | :------: | :--------: |
-|    1     |    1      |      2      |    1      |     2     |    4     |      4     |
+|    2     |    1      |      3      |    1      |     3     |    5     |      4     |
 
 ### Hours we have planned to invest
 

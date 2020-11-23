@@ -132,37 +132,42 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>10</td>
       <td>Emanuele</td>
       <td>Problem fix in API definition</td>
-      <td>To insert</td>
+      <td>Understanding semantic issues in APIAry</td>
     </tr>
     <tr>
       <td>11</td>
       <td style="text-align:center" colspan='3'>No Data Available</td>
     <tr>
     <tr>
-      <td rowspan='4'>12</td>
+      <td rowspan='5'>12</td>
+      <td>Emanuele, Massimo, Samuele, Simone</td>
+      <td>Migration from In-Memory database to MongoDB</td>
+      <td>Time wasted while understanding the best architecture for MongoDB</td>
+    </tr>
+    <tr>
       <td>Emanuele</td>
-      <td>Migration from In-Memory database to MongoDB <br> Defined and implemented class model <br> Added routes for class </td>
-      <td>To insert</td>
+      <td>Defined and implemented class model <br>Added routes for class <br> Rest method for get classes</td>
+      <td>Find how to implement complex schema with Mongoose for classes (for mongo DB)</td>
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>Migration from In-Memory database to MongoDB <br> Extended the user model with classes and comunications</td>
-      <td>To insert</td>
+      <td>Extended the user model with classes and comunications</td>
+      <td>To Insert</td>
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>Migration from In-Memory database to MongoDB <br> Added the login route and the authentication procedure using access token and refresh token</td>
+      <td>Added the login route and the authentication procedure using access token and refresh token</td>
       <td>Understand where to store the token in the client side wheter in cookies managed by the backend or in the session storage of the client</td>
     </tr>
     <tr>
       <td>Simone</td>
-      <td>Migration from In-Memory database to MongoDB <br> Definition of the GET classes API and definition of several schemas</td>
-      <td>To insert</td>
+      <td>Definition of the GET classes API and definition of several schemas</td>
+      <td>None except for time needed to define all base structures</td>
     </tr>
     <tr>
       <td>13</td>
       <td>Samuele</td>
-      <td>Fix of the refresh token implementation</td>
+      <td>Fix the refresh token implementation</td>
       <td>None</td>
     </tr>
     <tr>
@@ -173,7 +178,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td rowspan='4'>15</td>
       <td>Emanuele</td>
       <td>Implementation of the login user interface and the frontend script that handle it <br> Fix some tests in app.spec.ts <br> Fix test in github action by adding the Json web token's secrets</td>
-      <td>To insert</td>
+      <td>Understand how to do different action based on response code in fetch</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -188,7 +193,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Simone</td>
       <td>Get all classes API definition</td>
-      <td>To insert</td>
+      <td>Forgot to push on day 12 the actual API design</td>
     </tr>
     <tr>
       <td>16</td>
@@ -200,7 +205,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td rowspan='4'>17</td>
       <td>Emanuele</td>
       <td>Desing of the patch and delete API on classes resource <br> Implementation of the POST classes REST method <br> Correction of the location header field returned by the POST requests</td>
-      <td>To insert</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -209,19 +214,19 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>Protect the routes with the access token and role with documentation<br> Provide a basic structure for the requests with the bearer token in the frontend script <br> Fix the test with token request <br> Home, forbidden and server error page</td>
-      <td>None</td>
+      <td>Protect the routes with the access token and role with documentation<br> Provide a basic structure for the requests with the bearer token in the frontend script <br> Fix the test with token request <br>Home, forbidden and server error page</td>
+      <td>Defining a way in which the test cases can have predefined user with their access tokens before their execution. </td>
     </tr>
     <tr>
       <td>Simone</td>
       <td>Documentation of the routes and models of the resource class <br> Added the API definition GET and PATCH for the resource class given a specific id <br> Added the middlewares for the patch class routes <br> Get by id and patch by id REST methods implementation</td>
-      <td>To insert</td>
+      <td>None</td>
     </tr>
     <tr>
       <td rowspan='2'>18</td>
       <td>Emanuele</td>
       <td>Implementation of the test for POST class request, class model and header location in user.spec.ts</td>
-      <td>To insert</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -229,36 +234,21 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>To insert</td>
     </tr>
     <tr>
-      <td rowspan='4'>19</td>
-      <td>Emanuele</td>
+      <td rowspan='2'>19</td>
+      <td>Emanuele, Massimo, Samuele, Simone</td>
       <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
-      <td>To insert</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
-      <td>To insert</td>
+      <td>Find how to reset a field using mongoose without bypassing the model validator. <br> Usual JavaScript distraction mistakes</td>
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script <br> PATCH all and PATCH by id test implementation for class resource</td>
-      <td>To insert</td>
+      <td> PATCH all and PATCH by id test implementation for class resource</td>
+      <td>None</td>
     </tr>
     <tr>
-      <td>Simone</td>
-      <td>Implementation of the GET request of the class and user resource given query parameters methods, middlewares and routes. <br> Edit class UI implementation <br> Edit class UI and frontend script implementation <br> Delete class frontend script </td>
-      <td>To insert</td>
-    </tr>
-    <tr>
-      <td rowspan='2'>20</td>
-      <td>Emanuele</td>
+      <td>20</td>
+      <td>Emanuele, Simone</td>
       <td>Fix edit class frontend script</td>
-      <td>To insert</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>Fix edit class frontend script</td>
-      <td>To insert</td>
+      <td>Problems with JSON: bad data passed as fetch body</td>
     </tr>
   </tbody>
 </table>
@@ -291,10 +281,16 @@ TO INSERT
 
 ### Test cases
 
+The software testing method that we decided to use is the black box testing. We decided to focus more on testin the REST endpoints sending HTTP request with different inputs specifying the expected results. 
+
+Tests are defined using Mochajs and Chai.
+
 Check the `spec` folder in the repostitory. This folder has the same structure of lib: <br>e.g. the tests for `lib/controller/user.controller.ts` are in `spec/controller/user.controller.spec.ts`
 
 The tests are divided by functionality: <br>e.g the create part of the CRUD interface for users will have its set of tests that can be found in `spec/user.controller.spec.ts`, inside the function `describe('UserController', () => {...})` (which contains all the tests for the user controller), in `describe('#create', () => {...})`.
 Every test case is identified by `it('<brief sentence of what should happen on success>', () => {//test case implemetetion})`
+
+For a cleaner and more understandable code we decided to have a single test (e.g expect clause) in each it case.
 
 ## Product backlog refinement
 
@@ -307,12 +303,12 @@ TODO
 
 ## Sprint retrospective
 
-Except for the documentetion and testing tasks, we underestimated the hours needed, especially for the first time of doing certain tasks (which we also did together and took more time). 
+Except for the documentation and testing tasks, we underestimated the hours needed, especially for the first time of doing certain tasks (which we also did together and took more time). 
 
 Only few tasks near the end of the sprint were overestimated.
 
-When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a loo of time, due to many issues encountered during the migration and the time needed to learn how to send and retreive data from the database using mongoose.
+When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a lot of time, due to many issues encountered during the migration and the time needed to learn how to send and retreive data from the database using mongoose.
 
 Due to these necessities we had to increase the total amount of hours for the project.
 
-We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what taks and if the task was completed/done. In addtition to that we were almost alwais in a zoom call, so we had even another way to know the tasks in progress and the relative problems.
+We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what taks and if the task was completed/done. In addtition to that we were almost always in a zoom call, so we had even another way to know the tasks in progress and the relative problems.
