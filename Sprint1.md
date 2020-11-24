@@ -38,7 +38,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
     <tr>
       <td>3</td>
-      <td>Emanuele, Massimo, Samuele, Simone
+      <td>Emanuele, Massimo, Samuele, Simone</td>
       <td>Definition of the first API</td>
       <td>Problems encountered while using APIary with various syntax errors</td>
     </tr>
@@ -126,7 +126,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>9</td>
       <td>Massimo</td>
       <td>Insert classes UI page</td>
-      <td>None</td>
+      <td>Formatting datatables</td>
     </tr>
     <tr>
       <td>10</td>
@@ -152,7 +152,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Massimo</td>
       <td>Extended the user model with classes and comunications</td>
-      <td>To Insert</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -183,7 +183,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Massimo</td>
       <td>Implementation of the classes script in order to fetch the classes from the correct RESTful endpoint</td>
-      <td>To insert</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -199,7 +199,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>16</td>
       <td>Massimo</td>
       <td>Implementation of the frontend scripts in order to select the user to add to a specific class</td>
-      <td>To insert</td>
+      <td>Remove from datatables without redisplaying when something else is inserted</td>
     </tr>
     <tr>
       <td rowspan='4'>17</td>
@@ -210,7 +210,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Massimo</td>
       <td>Implementation of the frontend script to insert classes <br> General fix of this script due to a previous change in the backend</td>
-      <td>To insert</td>
+      <td>Generate a valid ObjectId without using mongoose (since it was not posssible)</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -231,7 +231,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Massimo</td>
       <td>Insert class frontend script and user model fix <br> Test for Class controller for GET and getById of the class resource <br> Documentation for edit class <br> Fix insert class frontend script</td>
-      <td>To insert</td>
+      <td>Problem updating users asynchronously before redirecting to the class list page</td>
     </tr>
     <tr>
       <td rowspan='2'>19</td>
@@ -273,11 +273,13 @@ We didn't need to design a scrum master because we know each other and we have h
 
 No one of us have a past experience with Scrum.
 
+### Burndown chart
 
+[[images/BurndownChart(Sprint1).svg]]
 
-### Brundown chart
-
-TO INSERT
+<!---
+![Burndown chart](images/BurndownChart(Sprint1).svg)
+-->
 
 ### Test cases
 
@@ -292,6 +294,9 @@ Every test case is identified by `it('<brief sentence of what should happen on s
 
 For a cleaner and more understandable code we decided to have a single test (e.g expect clause) in each it case.
 
+TODO INSERT ONLY THE MOST IMPORTANT TESTS FOR US.
+NOTES THAT TELLS HOW MANY LINES OF CODE, HOW MANY TEST CASES, METHOD OF TESTING USED. BRIEF TEST DESCRIPTION
+
 ## Product backlog refinement
 
 Due to problems later explained in the section _"Sprint retrospective"_, we had to remove some user stories from the sprint backlog.
@@ -299,7 +304,7 @@ We finished all the stories that we started during the sprint.
 
 ## Sprint demo 
 
-TODO
+TODO -> FINAL CONSIDERATIONS IN RETROSPECTIVE.
 
 ## Sprint retrospective
 

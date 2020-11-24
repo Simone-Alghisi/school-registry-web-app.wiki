@@ -27,6 +27,9 @@ Link to [Apiary](https://projectse2group062.docs.apiary.io/#)
 The product idea and the backlog remain the same as before: the only modification is related to the estimante of the user stories implemented in sprint 1. 
 
 ## Architecture
+
+TODO (maybe security things, and the already present datatable and useful elements, how did we implement the user stories)
+
 * Dynamic web application (client side)
 * RESTful server: node.js 
 * DataBase: MongoDB
@@ -101,13 +104,13 @@ Table: Hours per week per team member
 
 |  Lunedì  |  Martedì  |  Mercoledì  |  Giovedì  |  Venerdì  |  Sabato  |  Domenica  |
 | :------: | :------:  | :---------: | :-------: | :-------: | :------: | :--------: |
-|    2     |    1      |      3      |    1      |     3     |    5     |      4     |
+|    2     |    1      |      3      |    1      |     3     |    4     |      4     |
 
 ### Hours we have planned to invest
 
 |  Expected  |  Actual  |
 | :--------: | :------: |
-|    180     |   126    |
+|    151     |   150    |
 
 ## API endpoints
 * `/api/v1/users`
