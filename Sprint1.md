@@ -305,13 +305,14 @@ Every test case is identified by `it('<brief sentence of what should happen on s
 
 For a cleaner and more understandable code we decided to have a single test (e.g expect clause) in each it case.
 
-General statistics on the tests we have performed
-
-|  Total tests perfomed |  Classes/Entities tested  |
-|  :------------------: |  :---------------------:  |
-|          176          |            9              |
-
 For more details on the most important tests we have done: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
+
+General statistics on the tests we have performed:
+
+|  Total tests perfomed |  Classes/Entities tested  |     Lines for tests     |
+|  :------------------: |  :---------------------:  | :---------------------: |
+|          171          |            9              |          2261           |
+
 
 ## Product backlog refinement
 

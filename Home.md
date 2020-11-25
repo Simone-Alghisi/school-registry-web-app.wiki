@@ -35,11 +35,11 @@ The product idea and the backlog remain the same as before: the only modificatio
 * Testing: [Mochajs](https://mochajs.org/)
 * Security: The authentication is implemented using [JWT](https://jwt.io/) web token
 
-<!---
 [[images/SE2Architecture.svg]]
--->
 
+<!---
 ![SE2 Architecture](images/SE2Architecture.svg)
+-->
 
 ### How jwt are managed
  Each time the user authenticates sending to the `api/v1/login` endpoint his credentials (email and password), the server answers with two tokens:
@@ -102,6 +102,15 @@ We decided to use feature branches to work on new features.
 After the feature is complete, we proceed to merge the feature back to master branch.
 If the feature will affect all the other team members' work (e.g. the restyling of a common class) or if the content changed is very little, we decided to work directly on the master branch.
 
+### Developer team
+
+|  Name    |  Surname   |     Github          |  Matricola |
+| :-----:  | :--------: | :-----------------: | :--------: |
+| Emanuele | Beozzo     | `emanuelebeozzo`    | **201637** |
+| Massimo  | Rizzoli    | `massimo-rizzoli`   | **202691** |
+| Samuele  | Bortolotti | `samuelebortolotti` | **201647** |
+| Simone   | Alghisi    | `Simone-Alghisi`    | **202077** |
+
 ## Definition of Done:
 
 We have decided that the implementation of a user story is defined as finished when: 
@@ -111,15 +120,6 @@ We have decided that the implementation of a user story is defined as finished w
 * Code is reviewed/tested by another member of the team
 * Documentation is written and reviewed
 * Code is committed and merged into the distributed version control system
-
-### Developer team
-
-|  Name    |  Surname   |     Github          |  Matricola |
-| :-----:  | :--------: | :-----------------: | :--------: |
-| Emanuele | Beozzo     | `emanuelebeozzo`    | **201637** |
-| Massimo  | Rizzoli    | `massimo-rizzoli`   | **202691** |
-| Samuele  | Bortolotti | `samuelebortolotti` | **201647** |
-| Simone   | Alghisi    | `Simone-Alghisi`    | **202077** |
 
 ### Ideal weekly organization
 Having considered the lessons and commitments of taking other courses, we have defined the following table
