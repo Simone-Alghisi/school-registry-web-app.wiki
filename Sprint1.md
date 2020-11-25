@@ -250,6 +250,17 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>Fix edit class frontend script</td>
       <td>Problems with JSON: bad data passed as fetch body</td>
     </tr>
+    <tr>
+      <td rowspan='2'>21</td>
+      <td>Samuele</td>
+      <td>Fix refresh token for secretaries</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Emanuele, Simone</td>
+      <td>Fix routes tests</td>
+      <td>None</td>
+    </tr>
   </tbody>
 </table>
 
@@ -290,12 +301,17 @@ Tests are defined using Mochajs and Chai.
 Check the `spec` folder in the repostitory. This folder has the same structure of lib: <br>e.g. the tests for `lib/controller/user.controller.ts` are in `spec/controller/user.controller.spec.ts`
 
 The tests are divided by functionality: <br>e.g the create part of the CRUD interface for users will have its set of tests that can be found in `spec/user.controller.spec.ts`, inside the function `describe('UserController', () => {...})` (which contains all the tests for the user controller), in `describe('#create', () => {...})`.
-Every test case is identified by `it('<brief sentence of what should happen on success>', () => {//test case implemetetion})`
+Every test case is identified by `it('<brief sentence of what should happen on success>', () => {//test case implementation})`
 
 For a cleaner and more understandable code we decided to have a single test (e.g expect clause) in each it case.
 
-TODO INSERT ONLY THE MOST IMPORTANT TESTS FOR US.
-NOTES THAT TELLS HOW MANY LINES OF CODE, HOW MANY TEST CASES, METHOD OF TESTING USED. BRIEF TEST DESCRIPTION
+General statistics on the tests we have performed
+
+|  Total tests perfomed |  Classes/Entities tested  |
+|  :------------------: |  :---------------------:  |
+|          176          |            9              |
+
+For more details on the most important tests we have done: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
 
 ## Product backlog refinement
 
@@ -304,7 +320,7 @@ We finished all the stories that we started during the sprint.
 
 ## Sprint demo 
 
-TODO -> FINAL CONSIDERATIONS IN RETROSPECTIVE.
+The sprint demo was performed with the professors and the system, deployed on Heroku, answered correctly to the requests sent. The resources which were tested are related to the secretariat and in particular to the creation and the mantainment of users (student, professor, secretary) and classes. 
 
 ## Sprint retrospective
 

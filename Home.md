@@ -28,22 +28,44 @@ The product idea and the backlog remain the same as before: the only modificatio
 
 ## Architecture
 
-TODO (maybe security things, and the already present datatable and useful elements, how did we implement the user stories)
+* Dynamic web application (HTML and JavaScript, client side)
+* RESTful server: [node.js](https://nodejs.org/en/) 
+* DataBase: [MongoDB](https://www.mongodb.com/)
+* Hosting Platform: [Heroku](https://dashboard.heroku.com/)
+* Testing: [Mochajs](https://mochajs.org/)
+* Security: The authentication is implemented using [JWT](https://jwt.io/) web token
 
-* Dynamic web application (client side)
-* RESTful server: node.js 
-* DataBase: MongoDB
-* Hosting Platform: Heroku
-* Testing: Mochajs
+<!---
+[[images/SE2Architecture.svg]]
+-->
 
-Request to the rest API are made by the client using fetch to inject data into the web pages.
+![SE2 Architecture](images/SE2Architecture.svg)
 
-Data is stored on a remote MongoDB DataBase.
+### How jwt are managed
+ Each time the user authenticates sending to the `api/v1/login` endpoint his credentials (email and password), the server answers with two tokens:
+  * `accessToken`: short-lived token (about 15 minutes for security reasons), used for accessing the resources
+  * `refreshToken`: medium-lived token (about 2 hours) used for requesting a new access token
 
-Deploy on the Heroku plateform and Testing are performed through GitHub Actions. 
+After the client has received the tokens, it stores them into the browser `sessionStorage` (a local storage where the data is cleared when the page session ends). 
+In this way get tokens from different HTML page is simple.
+When the accessToken used by the client expires and the user is still willing to work with the resources, it is necessary to request a new accessToken, this can be done by sending the refreshToken at the `api/v1/login/refresh` endpoint; the client receives the new accessToken to use for new requests.
+You can get the protected resouces by adding a valid access json web token with the right privileges (role encoded in the signed token) in the `Authorization` header preceded by `Bearer`, as follows:
+
+|         Header       |              Value          |
+| :------------------- | :-------------------------- |
+|    Authorization     |   Bearer &lt; token &gt;    |
+
+
+### Frontend API requests
+Request to the rest API are made by the client using [fetch api](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), with the returned results we used [JQuery](https://jquery.com/) to inject data into the web pages. 
+
+### Database
+Data is stored on a remote MongoDB DataBase ([MongoDB Atlas](https://www.mongodb.com/cloud/atlas)).
+
+### Deploy
+Deploy on the Heroku platform and Testing are performed through [GitHub Actions](https://github.com/features/actions). 
 
 For security reasons confidential contents are included in GitHub Secrets. 
-
 
 ## Repository organization
 
@@ -61,6 +83,8 @@ We focused a lot on defining a project structure in a way it is easily mantainab
   * `js` contains the JavaScript files used for performing the fetch requests
     * `plugins` contains the JavaScript files for frontend plugins
 * `spec` contains the tests with regard to the backend API. The structure is the same as the `lib` folder.
+
+The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/about/) is written in `swagger.yaml` file, located in root directory of the project folder.
 
 ## Implementation choices
 
