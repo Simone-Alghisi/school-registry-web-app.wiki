@@ -4,9 +4,9 @@
 
 ## Links
 
-Link to the [[Sprint #2 backlog spreadsheet|]]
+Link to the [[Sprint #2 backlog spreadsheet|https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925]]
 
-Link to the [[Project board|https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925]]
+Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/projects/2]]
 
 ### Dynamics
 
