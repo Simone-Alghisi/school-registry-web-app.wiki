@@ -25,8 +25,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='4'>1</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added rest method, documentation and test for the delete method of a class</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -40,14 +40,14 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Designed the Delete Classes API on yaml</td>
+      <td>None</td>
     </tr>
     <tr>
       <td rowspan='4'>2</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Designed the post grades API in yaml <br> Created UI for insert grades page and the comunication between frontend and rest API</td>
+      <td>Retrive with jquery the correct grade selected associate with every single student.</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -63,8 +63,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Created the base structure for the UI of the professor as well as the frontend interaction</td>
+      <td>Huge problems with fetches and asyncronous functions: solved the moment I stopped using a fetch inside a fetch and shifted the complexity on a handle variable</td>
     </tr>
   </tbody>
 </table>
