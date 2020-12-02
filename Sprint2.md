@@ -66,6 +66,27 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>Created the base structure for the UI of the professor as well as the frontend interaction</td>
       <td>Huge problems with fetches and asyncronous functions: solved the moment I stopped using a fetch inside a fetch and shifted the complexity on a handle variable</td>
     </tr>
+     <tr>
+      <td rowspan='4'>3</td>
+      <td>Emanuele</td>
+      <td>To do</td>
+      <td>To do</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>To do</td>
+      <td>To do</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Added test database URI in Github action configuration <br> Implemented grade black box tests</td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>To do</td>
+      <td>To do</td>
+    </tr>
   </tbody>
 </table>
 
