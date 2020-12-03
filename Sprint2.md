@@ -30,8 +30,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>API design for list of grades of a class<br> REST method get for all grades of a class</td>
+      <td>Defining new type in yaml</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -44,15 +44,10 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>None</td>
     </tr>
     <tr>
-      <td rowspan='4'>2</td>
+      <td rowspan='3'>2</td>
       <td>Emanuele</td>
       <td>Designed the post grades API in yaml <br> Created UI for insert grades page and the comunication between frontend and rest API</td>
       <td>Retrive with jquery the correct grade selected associate with every single student.</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -74,8 +69,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Tests for get grades API <br> Changed model in API design for class.grades_list, class.communications and user.communications </td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -95,8 +90,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added REST implementation of get by id API for grades</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
