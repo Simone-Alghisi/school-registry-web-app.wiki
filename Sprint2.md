@@ -66,8 +66,29 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>Created the base structure for the UI of the professor as well as the frontend interaction</td>
       <td>Huge problems with fetches and asyncronous functions: solved the moment I stopped using a fetch inside a fetch and shifted the complexity on a handle variable</td>
     </tr>
-     <tr>
+    <tr>
       <td rowspan='4'>3</td>
+      <td>Emanuele</td>
+      <td>Fixed some problems in the insert grade UI and addded some dynamicity in the page <br> Fixed middleware to allow professor to get student of classes <br>Designed the delete and deleteAll grades API in yaml</td>
+      <td>Some problems in passing and retriving parametres within the url between professor pages</td>
+    </tr>
+    <tr>
+      <td>Massimo</td>
+      <td>To do</td>
+      <td>To do</td>
+    </tr>
+    <tr>
+      <td>Samuele</td>
+      <td>Added test database URI in Github action configuration <br> Implemented grade black box tests <br> Edit grades API documentation <br> Insert Grade methods documentation </td>
+      <td>None</td>
+    </tr>
+    <tr>
+      <td>Simone</td>
+      <td>Finished up the design and the frontend iteration for grades (accessible from the professor page)</td>
+      <td>JQuery didn't want to collaborate showing some minor error </td>
+    </tr>
+    <tr>
+      <td rowspan='4'>4</td>
       <td>Emanuele</td>
       <td>To do</td>
       <td>To do</td>
@@ -79,8 +100,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>Added test database URI in Github action configuration <br> Implemented grade black box tests</td>
-      <td>None</td>
+      <td>To do</td>
+      <td>To do</td>
     </tr>
     <tr>
       <td>Simone</td>
