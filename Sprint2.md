@@ -83,10 +83,10 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>JQuery didn't want to collaborate showing some minor error </td>
     </tr>
     <tr>
-      <td rowspan='4'>4</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td rowspan='3'>4</td>
+      <td>Emanuele, Samuele</td>
+      <td>Start to work at Check Grades UI</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -94,20 +94,20 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>None</td>
     </tr>
     <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Started REST implementation of patch API for grades</td>
+      <td>Problems with mongoDB syntax to change only specific elements of an object</td>
     </tr>
     <tr>
-      <td rowspan='4'>5</td>
+      <td rowspan='5'>5</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added documentation for insert grades<br>Added middlware to verify the type of fieled in patch grades</td>
+      <td>Javascript strange behaviour in comparisons with empty filed</td>
+    </tr>
+    <tr>
+      <td>Emanuele, Samuele</td>
+      <td>Edit Grade user interface</td>
+      <td>JQuery Datatables do not adapt to the fields' change. We had various issues trying to make it editable but without any result; switch to normal html tables help us a lot to complete the work.</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -116,40 +116,23 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Fix some tests strange behavior</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added REST implementation of patch API for grades <br> Added patch grades test cases</td>
+      <td>None</td>
     </tr>
     <tr>
-      <td rowspan='4'>6</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>6</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
     <tr>
       <td rowspan='4'>7</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added some HTML pages for student <br> Created the page for the students to view grades and the interaction between the UI and the API</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -158,8 +141,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Check grades tests <br> Middlewares and routes fixed by assigning the right priviledges to access the resource</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Simone</td>
