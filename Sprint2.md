@@ -111,8 +111,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td> Implementetion of the deleteAll and deleteById methods for the REST API delete</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -129,15 +129,10 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
     <tr>
-      <td rowspan='4'>7</td>
+      <td rowspan='2'>7</td>
       <td>Emanuele</td>
       <td>Added some HTML pages for student <br> Created the page for the students to view grades and the interaction between the UI and the API</td>
       <td>None</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
     </tr>
     <tr>
       <td>Samuele</td>
@@ -145,30 +140,30 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>None</td>
     </tr>
     <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td rowspan='4'>8</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td rowspan='5'>8</td>
+      <td>Emanuele, Samuele</td>
+      <td>Get and get by id communication API design </td> Added rest methods to get the communications received and to get by id a single comunication received <br> Added rest method to get the communications sended by the secretaries and to get by id a single communication sended </td>
+      <td>How to handle the diffences between sended communications for by secretary and received comunications for other users</td>
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added Delete logic for grades</td>
+      <td>Understand how and when to delete according to clicking out of the modal and confirming/cancelling</td>
+    </tr>
+    <tr>
+      <td>Massimo, Simone</td>
+      <td>Implemented Rest mothods for Yourself</td>
+      <td>Time wasted when deciding how to handle the new resource to keep it REST</td>
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Modified the Github Action test workflow</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added test cases for delete grades and other not allowed methods <br> Designed the post communication API in yaml <br> Designed the yourself base structure and the get yourself API in yaml</td>
+      <td>Little problem understanding how oneOf should be used in swagger editor</td>
     </tr>
     <tr>
       <td rowspan='4'>9</td>

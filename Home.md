@@ -84,7 +84,7 @@ We focused a lot on defining a project structure in a way it is easily mantainab
     * `plugins` contains the JavaScript files for frontend plugins
 * `spec` contains the tests with regard to the backend API. The structure is the same as the `lib` folder.
 
-The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/about/) is written in `swagger.yaml` file, located in root directory of the project folder.
+The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/about/) is written in `oas3.yaml` file, located in root directory of the project folder.
 
 ## Implementation choices
 
