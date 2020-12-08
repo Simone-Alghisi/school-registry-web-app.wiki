@@ -173,8 +173,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Created UI for checking communications as secretary</td>
+      <td>Asynchronous retrival of data (solved with promises)</td>
     </tr>
     <tr>
       <td>Samuele</td>
