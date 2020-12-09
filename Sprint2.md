@@ -166,46 +166,26 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>Little problem understanding how oneOf should be used in swagger editor</td>
     </tr>
     <tr>
-      <td rowspan='4'>9</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
+      <td rowspan='1'>9</td>
       <td>Massimo</td>
       <td>Created UI for checking communications as secretary</td>
       <td>Asynchronous retrival of data (solved with promises)</td>
     </tr>
     <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td rowspan='4'>10</td>
+      <td rowspan='3'>10</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added test methods for list and get by id for the sended communications (only available to secretaries)</td>
+      <td>Retrive a valid communication id from the database for tests purpose (not all users have communications)</td>
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Professors' UI for Check communication</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added the base documentation (routes, middlewares, controller and services) for the communications resource and for different get communications methods <br> fixed a bug in the grades test cases </td>
+      <td>Discovering what was the problem in the grade test case</td>
     </tr>
     <tr>
       <td rowspan='4'>11</td>
