@@ -185,7 +185,7 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Simone</td>
       <td>Added the base documentation (routes, middlewares, controller and services) for the communications resource and for different get communications methods <br> fixed a bug in the grades test cases </td>
-      <td>Discovering what was the problem in the grade test case</td>
+      <td>Discovering what the problem was in the grade test case</td>
     </tr>
     <tr>
       <td rowspan='4'>11</td>
