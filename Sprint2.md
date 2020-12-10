@@ -195,8 +195,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added recipients retrival and removal of duplicate elements for check communications for secretariat</td>
+      <td>Very slow loading due to the many requests needed (solved with various optimizations)</td>
     </tr>
     <tr>
       <td>Samuele</td>
