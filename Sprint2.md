@@ -295,6 +295,8 @@ General statistics on the tests we have performed in these two sprints:
 
 ## Product backlog refinement
 
+As explained _"Sprint retrospective"_, we completed the user stories selected for the sprint earlier, so we added new ones until we reached our total time goal.
+
 ## Sprint demo 
 
 The application can be accessed from this link: [Project demo](https://project-se-2-group-06.herokuapp.com/)
@@ -312,4 +314,7 @@ We have made the following users available with their credentials:
 
 This sprint we tried to make a better estimate for the hors needed. Since in the last sprint we underestimated the time, we made estimates with more hours.
 
-These estimates were such that we did not have to remove stories. On the contrary we overestimated the time needed to complete the stories, and so we were able to add three new stories
+These estimates were such that we did not have to remove stories. On the contrary we overestimated the time needed to complete the stories, and so we were able to add three new stories. 
+
+The stories we added were not part of the initial sprint goal.
+We added stories for the implementation of the sending, receiving and viewing of communications.
