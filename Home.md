@@ -19,7 +19,7 @@ Link to the [Github repository](https://github.com/Simone-Alghisi/projectSe2grou
 
 Link to [sprint backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing) 
 
-Link to [Heroku](https://project-se-2-group-06.herokuapp.com/api/v1)
+Link to [Heroku](https://project-se-2-group-06.herokuapp.com/)
 
 Link to [Apiary](https://projectse2group062.docs.apiary.io/#)
 
@@ -31,7 +31,7 @@ The product idea and the backlog remain the same as before: the only modificatio
 * Dynamic web application (HTML and JavaScript, client side)
 * RESTful server: [node.js](https://nodejs.org/en/) 
 * DataBase: [MongoDB](https://www.mongodb.com/)
-* Hosting Platform: [Heroku](https://dashboard.heroku.com/)
+* Hosting Platform: [Heroku](https://www.heroku.com)
 * Testing: [Mochajs](https://mochajs.org/)
 * Security: The authentication is implemented using [JWT](https://jwt.io/) web token
 
@@ -55,6 +55,10 @@ You can get the protected resouces by adding a valid access json web token with 
 | :------------------- | :-------------------------- |
 |    Authorization     |   Bearer &lt; token &gt;    |
 
+
+### About API documentation
+
+Since [Apiary](https://apiary.io/) does not fully support the OpenAPI 3.0 specification, we highly reccomend to use [Swagger editor](https://editor.swagger.io/) as the default tool to refer the API documentation.
 
 ### Frontend API requests
 Request to the rest API are made by the client using [fetch api](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), with the returned results we used [JQuery](https://jquery.com/) to inject data into the web pages. 
@@ -132,13 +136,32 @@ Table: Hours per week per team member
 
 ### Hours we have planned to invest
 
+#### In the first sprint 
+
 |  Expected  |  Actual  |
 | :--------: | :------: |
 |    151     |   150    |
 
-## API endpoints
+#### In the second sprint
+
+|  Expected  |  Actual  |
+| :--------: | :------: |
+|   sample   |  sample  |
+
+#### With a total of
+
+|  Expected  |  Actual  |
+| :--------: | :------: |
+|   sample   |  sample  |
+
+## RESTful API endpoints
+* `/api/v1/yourself`
+* `/api/v1/login`
+* `/api/v1/communications`
 * `/api/v1/users`
+* `/api/v1/users/:id/communications`
 * `/api/v1/classes`
+* `/api/v1/classes/:id/grades`
 
 ## Sprints
 * [[Sprint #1|Sprint1]]

@@ -1,12 +1,13 @@
 # Sprint #2
 
 ## Brief description 
+The goal of the sprint is to implement the management of grades, so that the professors can assign grades to students of their class and the students can see the list of their grades.
 
 ## Links
 
-Link to the [[Sprint #2 backlog spreadsheet|https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925]]
+Link to the [Sprint #2 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925)
 
-Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/projects/2]]
+Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/projects/2)
 
 ### Dynamics
 
@@ -190,8 +191,8 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='4'>11</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added test for list and get by id for communications received and fix middleware for this methods<br> Added field recipient in response method for communications sended by secretary <br> Fixed communications test regarding recipient field</td>
+      <td>Needed of deep copy to be able to add a field in a object returned by Mongoose</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -200,19 +201,19 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Fix OpenAPI 3.0 documentation for send communication <br> Implementation of send communication REST method <br> Documentation for send communication REST method <br> Tests for send communication REST method</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Added insertCommunications UI and frontend</td>
+      <td>None</td>
     </tr>
     <tr>
       <td rowspan='4'>12</td>
       <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>Update API file with recipient field in communications</td>
+      <td>None</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -230,104 +231,85 @@ Link to the [[Project board|https://github.com/Simone-Alghisi/projectSe2group06/
       <td>To do</td>
     </tr>
     <tr>
-      <td rowspan='4'>13</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>13</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
     <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>14</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
     <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>15</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
     <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td rowspan='4'>14</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td rowspan='4'>15</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td rowspan='4'>16</td>
-      <td>Emanuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <td>16</td>
+      <td style="text-align:center" colspan='3'>No Data Available</td>
     </tr>
   </tbody>
 </table>
 
 #### Team working
 
+We mostly worked at the same time, while being in the same zoom call. We worked individually, but in this way we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for propper daily meetings.
+
+This sprint we also worked completely separatly at times and we updated each other by updating the project board and with messages in our group chat or the next time we met.
+
+On more difficult tasks (there were fewer this sprint) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
+
 #### Team organization
+
+We usually organize the work by dividing it in tasks to perform individually.
+
+Unfortunately this has not always been possibile due to the fact that the implementation of some methods involved all the others' job.
+
+That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time but it helped us to better understand the work of the others and how to collaborate as a team.
+
+This sprint whe did not have to use the real time collaboration as much, since there were fewer stories that required us to work together in real time.
 
 ### Scrum prescriptions
 
+As per the first sprint, we had no need for propper daily meetings, since we updated each other in almost real time, and we had no need for a scrum master.
+
+This time the project board has been useful especially for the days in which we did not meet each other on a zoom call but we continued to work on the project. This allowed us to know who was working on what in real time.
+
 ### Burndown chart
 
+[[images/BurndownChart(Sprint2).svg]]
+
+<!---
+![Burndown chart](images/BurndownChart(Sprint2).svg)
+-->
+
 ### Test cases
+
+Also in this Sprint we used the same testing methodologies as the previous one. We therefore decided to keep the black box testing methodology and focus, as we have done in the earlier phase, on testing the REST endpoints sending HTTP requests.
+
+For more details on the most important tests we have done during the project: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
+
+General statistics on the tests we have performed in these two sprints:
+
+|  Total tests perfomed |  Classes/Entities tested   |     Lines for tests     |
+|  :------------------: |  :----------------------:  | :---------------------: |
+|          todo          |            13              |          todo           |
 
 ## Product backlog refinement
 
 ## Sprint demo 
 
+The application can be accessed from this link: [Project demo](https://project-se-2-group-06.herokuapp.com/)
+
+We have made the following users available with their credentials:
+
+|    Name    |  Surname      |                 Email             |        Password        |   Role    |
+| :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
+|  Mellissa  |  Anderson     |  `mellissa.anderson@outlook.com`  |  `sesamestreet123`     | Secretary |
+|  Kasandra  |  Daniels      |  `kasandra.daniels@gmail.com`     |  `ilovetoridemybike15` | Professor |
+|  Michele   |  Delle Piane  |  `michele.dellepiane@virgilio.it` |  `transistors87`       | Student   |
+
+
 ## Sprint retrospective
+
+This sprint we tried to make a better estimate for the hors needed. Since in the last sprint we underestimated the time, we made estimates with more hours.
+
+These estimates were such that we did not have to remove stories. On the contrary we overestimated the time needed to complete the stories, and so we were able to add three new stories

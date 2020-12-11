@@ -8,7 +8,7 @@ The goal of the sprint is to implement the main feature of the secrariat in orde
 
 ### Planning
 
-Link to the [Sprint #1 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing) 
+Link to the [Sprint #1 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=2146504362) 
 
 Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/projects/1)
 
@@ -280,7 +280,7 @@ That is the reason why, there were times where we used to work all together in t
 
 There was no need for a propper daily scrum meeting, since we were working at the same time. This ment that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them.
 
-We didn't need to design a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's not designated leader among us.
+We didn't need to designate a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's not designated leader among us.
 
 No one of us have a past experience with Scrum.
 
@@ -294,7 +294,7 @@ No one of us have a past experience with Scrum.
 
 ### Test cases
 
-The software testing method that we decided to use is the black box testing. We decided to focus more on testin the REST endpoints sending HTTP request with different inputs specifying the expected results. 
+The software testing method that we decided to use is the black box testing. We decided to focus more on testing the REST endpoints sending HTTP requests with different inputs specifying the expected results. 
 
 Tests are defined using Mochajs and Chai.
 
@@ -307,7 +307,7 @@ For a cleaner and more understandable code we decided to have a single test (e.g
 
 For more details on the most important tests we have done: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
 
-General statistics on the tests we have performed:
+General statistics on the tests we have performed in this sprint:
 
 |  Total tests perfomed |  Classes/Entities tested  |     Lines for tests     |
 |  :------------------: |  :---------------------:  | :---------------------: |
@@ -322,6 +322,16 @@ We finished all the stories that we started during the sprint.
 ## Sprint demo 
 
 The sprint demo was performed with the professors and the system, deployed on Heroku, answered correctly to the requests sent. The resources which were tested are related to the secretariat and in particular to the creation and the mantainment of users (student, professor, secretary) and classes. 
+
+The application can be accessed from this link: [Project demo](https://project-se-2-group-06.herokuapp.com/)
+
+We have made the following users available with their credentials:
+
+|    Name    |  Surname  |            Email            |  Password  |   Role   |
+| :--------: |  :------: |  :------------------------: | :--------: | :------: |
+|  Mellissa  |  Anderson  |  `mellissa.anderson@outlook.com` |  `sesamestreet123`  | Secretary |
+|  Kasandra  |  Daniels  |  `kasandra.daniels@gmail.com` |  `ilovetoridemybike15`  | Professor |
+|  Michele  |  Delle Piane  |  `michele.dellepiane@virgilio.it` |  `transistors87`  | Student |
 
 ## Sprint retrospective
 
