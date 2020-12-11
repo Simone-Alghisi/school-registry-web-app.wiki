@@ -39,7 +39,7 @@ The product idea and the backlog remain the same as before: the only modificatio
 [[images/SE2Architecture_production.svg]]
 
 <!---
-![SE2 Architecture](images/SE2Architecture_production.svg)
+![SE2 Production Architecture](images/SE2Architecture_production.svg)
 -->
 
 ### Testing environment
@@ -53,7 +53,7 @@ The product idea and the backlog remain the same as before: the only modificatio
 [[images/SE2Architecture_testing.svg]]
 
 <!---
-![SE2 Architecture](images/SE2Architecture_testing.svg)
+![SE2 Testing Architecture](images/SE2Architecture_testing.svg)
 -->
 
 ### How jwt are managed
