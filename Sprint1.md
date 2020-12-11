@@ -46,7 +46,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td rowspan='4'>4</td>
       <td>Emanuele</td>
       <td>Added base structure (Routes & Controller) <br> Test Cases for Search User <br> Delete user API designed</td>
-      <td>Problems understanding how to organize modular prject structures</td>
+      <td>Problems understanding how to organize modular project structures</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -151,13 +151,13 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>Extended the user model with classes and comunications</td>
+      <td>Extended the user model with classes and communications</td>
       <td>None</td>
     </tr>
     <tr>
       <td>Samuele</td>
       <td>Added the login route and the authentication procedure using access token and refresh token</td>
-      <td>Understand where to store the token in the client side wheter in cookies managed by the backend or in the session storage of the client</td>
+      <td>Understand where to store the token in the client side whether in cookies managed by the backend or in the session storage of the client</td>
     </tr>
     <tr>
       <td>Simone</td>
@@ -204,7 +204,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='4'>17</td>
       <td>Emanuele</td>
-      <td>Desing of the patch and delete API on classes resource <br> Implementation of the POST classes REST method <br> Correction of the location header field returned by the POST requests</td>
+      <td>Design sing of the patch and delete API on classes resource <br> Implementation of the POST classes REST method <br> Correction of the location header field returned by the POST requests</td>
       <td>None</td>
     </tr>
     <tr>
@@ -266,19 +266,19 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
 
 #### Team working
 
-We generally worked at the same time, while being in the same zoom call. We worked individually, but in this way we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for propper daily meetings.
+We generally worked at the same time, while being in the same zoom call. We worked individually, but in this way, we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for proper daily meetings.
 On more difficult tasks (usually when we started something completely new) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
 
 #### Team organization
 
 We usually organize the work by dividing it in tasks to perform individually.
 
-Unfortunately this has not always been possibile due to the fact that the implementation of some methods involved all the others' job.
+Unfortunately, this has not always been possibile due to the fact that the implementation of some methods involved all the others' job.
 That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time but it helped us to better understand the work of the others and how to collaborate as a team.
 
 ### Scrum prescriptions
 
-There was no need for a propper daily scrum meeting, since we were working at the same time. This ment that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them.
+There was no need for a proper daily scrum meeting since we were working at the same time. This meant that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them.
 
 We didn't need to designate a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's not designated leader among us.
 
@@ -298,20 +298,20 @@ The software testing method that we decided to use is the black box testing. We 
 
 Tests are defined using Mochajs and Chai.
 
-Check the `spec` folder in the repostitory. This folder has the same structure of lib: <br>e.g. the tests for `lib/controller/user.controller.ts` are in `spec/controller/user.controller.spec.ts`
+Check the `spec` folder in the repository. This folder has the same structure of lib: <br>e.g. the tests for `lib/controller/user.controller.ts` are in `spec/controller/user.controller.spec.ts`
 
 The tests are divided by functionality: <br>e.g the create part of the CRUD interface for users will have its set of tests that can be found in `spec/user.controller.spec.ts`, inside the function `describe('UserController', () => {...})` (which contains all the tests for the user controller), in `describe('#create', () => {...})`.
 Every test case is identified by `it('<brief sentence of what should happen on success>', () => {//test case implementation})`
 
-For a cleaner and more understandable code we decided to have a single test (e.g expect clause) in each it case.
+For a cleaner and more understandable code we decided to have a single test (e.g. expect clause) in each it case.
 
 For more details on the most important tests we have done: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
 
 General statistics on the tests we have performed in this sprint:
 
-|  Total tests perfomed |  Classes/Entities tested  |     Lines for tests     |
-|  :------------------: |  :---------------------:  | :---------------------: |
-|          171          |            9              |          2261           |
+|  Total tests performed |  Classes/Entities tested  |     Lines for tests     |
+|  :-------------------: |  :---------------------:  | :---------------------: |
+|          171           |            9              |          2261           |
 
 
 ## Product backlog refinement
@@ -327,11 +327,11 @@ The application can be accessed from this link: [Project demo](https://project-s
 
 We have made the following users available with their credentials:
 
-|    Name    |  Surname  |            Email            |  Password  |   Role   |
-| :--------: |  :------: |  :------------------------: | :--------: | :------: |
-|  Mellissa  |  Anderson  |  `mellissa.anderson@outlook.com` |  `sesamestreet123`  | Secretary |
-|  Kasandra  |  Daniels  |  `kasandra.daniels@gmail.com` |  `ilovetoridemybike15`  | Professor |
-|  Michele  |  Delle Piane  |  `michele.dellepiane@virgilio.it` |  `transistors87`  | Student |
+|    Name    |  Surname      |                 Email             |        Password        |   Role    |
+| :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
+|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`  |  `sesamestreet123`     | Secretary |
+|  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
+|  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it` |  `transistors87`       | Student   |
 
 ## Sprint retrospective
 
@@ -339,8 +339,8 @@ Except for the documentation and testing tasks, we underestimated the hours need
 
 Only few tasks near the end of the sprint were overestimated.
 
-When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a lot of time, due to many issues encountered during the migration and the time needed to learn how to send and retreive data from the database using mongoose.
+When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a lot of time, due to many issues encountered during the migration and the time needed to learn how to send and retrieve data from the database using mongoose.
 
 Due to these necessities we had to increase the total amount of hours for the project.
 
-We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what taks and if the task was completed/done. In addtition to that we were almost always in a zoom call, so we had even another way to know the tasks in progress and the relative problems.
+We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what task and if the task was completed/done. In addition to that we were almost always in a zoom call, so we had even another way to know the tasks in progress and the relative problems.

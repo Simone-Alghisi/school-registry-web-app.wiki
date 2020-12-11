@@ -1,6 +1,7 @@
 # Sprint #2
 
 ## Brief description 
+
 The goal of the sprint is to implement the management of grades, so that the professors can assign grades to students of their class and the students can see the list of their grades.
 
 ## Links
@@ -47,26 +48,26 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='3'>2</td>
       <td>Emanuele</td>
-      <td>Designed the post grades API in yaml <br> Created UI for insert grades page and the comunication between frontend and rest API</td>
-      <td>Retrive with jquery the correct grade selected associate with every single student.</td>
+      <td>Designed the post grades API in yaml <br> Created UI for insert grades page and the communication between frontend and rest API</td>
+      <td>Retrieve with jquery the correct grade selected associate with every single student.</td>
     </tr>
     <tr>
       <td>Samuele</td>
       <td>Fix refresh token request in the frontend <br> Modified the User and Class schema in a way that are more flexible for our needs <br>
-      Defined REST API method for inserting students grades
+      Defined REST API method for inserting students' grades
       </td>
       <td>Finding a good way to organize grades and communications <br>Find a way to push an element into an array using Mongoose Documents</td>
     </tr>
     <tr>
       <td>Simone</td>
       <td>Created the base structure for the UI of the professor as well as the frontend interaction</td>
-      <td>Huge problems with fetches and asyncronous functions: solved the moment I stopped using a fetch inside a fetch and shifted the complexity on a handle variable</td>
+      <td>Huge problems with fetches and asynchronous functions: solved the moment I stopped using a fetch inside a fetch and shifted the complexity on a handle variable</td>
     </tr>
     <tr>
       <td rowspan='4'>3</td>
       <td>Emanuele</td>
-      <td>Fixed some problems in the insert grade UI and addded some dynamicity in the page <br> Fixed middleware to allow professor to get student of classes <br>Designed the delete and deleteAll grades API in yaml</td>
-      <td>Some problems in passing and retriving parametres within the url between professor pages</td>
+      <td>Fixed some problems in the insert grade UI and added some dynamicity in the page <br> Fixed middleware to allow professor to get student of classes <br>Designed the delete and deleteAll grades API in yaml</td>
+      <td>Some problems in passing and retrieving parameters within the url between professor pages</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -102,7 +103,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='5'>5</td>
       <td>Emanuele</td>
-      <td>Added documentation for insert grades<br>Added middlware to verify the type of fieled in patch grades</td>
+      <td>Added documentation for insert grades<br>Added middleware to verify the type of field in patch grades</td>
       <td>Javascript strange behaviour in comparisons with empty filed</td>
     </tr>
     <tr>
@@ -112,7 +113,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo</td>
-      <td> Implementetion of the deleteAll and deleteById methods for the REST API delete</td>
+      <td> Implementation of the deleteAll and deleteById methods for the REST API delete</td>
       <td>None</td>
     </tr>
     <tr>
@@ -137,14 +138,14 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Samuele</td>
-      <td>Check grades tests <br> Middlewares and routes fixed by assigning the right priviledges to access the resource</td>
+      <td>Check grades tests <br> Middlewares and routes fixed by assigning the right privileges to access the resource</td>
       <td>None</td>
     </tr>
     <tr>
       <td rowspan='5'>8</td>
       <td>Emanuele, Samuele</td>
-      <td>Get and get by id communication API design </td> Added rest methods to get the communications received and to get by id a single comunication received <br> Added rest method to get the communications sended by the secretaries and to get by id a single communication sended </td>
-      <td>How to handle the diffences between sended communications for by secretary and received comunications for other users</td>
+      <td>Get and get by id communication API design </br> Added rest methods to get the communications received and to get by id a single communication received <br> Added rest method to get the communications sent by the secretaries and to get by id a single communication sent </td>
+      <td>How to handle the differences between sent communications for by secretary and received comunications for other users</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -153,7 +154,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     </tr>
     <tr>
       <td>Massimo, Simone</td>
-      <td>Implemented Rest mothods for Yourself</td>
+      <td>Implemented Rest methods for Yourself</td>
       <td>Time wasted when deciding how to handle the new resource to keep it REST</td>
     </tr>
     <tr>
@@ -170,13 +171,13 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td rowspan='1'>9</td>
       <td>Massimo</td>
       <td>Created UI for checking communications as secretary</td>
-      <td>Asynchronous retrival of data (solved with promises)</td>
+      <td>Asynchronous retrieval of data (solved with promises)</td>
     </tr>
     <tr>
       <td rowspan='3'>10</td>
       <td>Emanuele</td>
-      <td>Added test methods for list and get by id for the sended communications (only available to secretaries)</td>
-      <td>Retrive a valid communication id from the database for tests purpose (not all users have communications)</td>
+      <td>Added test methods for list and get by id for the sent communications (only available to secretaries)</td>
+      <td>Retrieve a valid communication id from the database for tests purpose (not all users have communications)</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -191,12 +192,12 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td rowspan='4'>11</td>
       <td>Emanuele</td>
-      <td>Added test for list and get by id for communications received and fix middleware for this methods<br> Added field recipient in response method for communications sended by secretary <br> Fixed communications test regarding recipient field</td>
+      <td>Added test for list and get by id for communications received and fix middleware for these methods<br> Added field recipient in response method for communications sent by secretary <br> Fixed communications test regarding recipient field</td>
       <td>Needed of deep copy to be able to add a field in a object returned by Mongoose</td>
     </tr>
     <tr>
       <td>Massimo</td>
-      <td>Added recipients retrival and removal of duplicate elements for check communications for secretariat</td>
+      <td>Added recipients' retrieval and removal of duplicate elements for check communications for secretariat</td>
       <td>Very slow loading due to the many requests needed (solved with various optimizations)</td>
     </tr>
     <tr>
@@ -251,9 +252,9 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
 
 #### Team working
 
-We mostly worked at the same time, while being in the same zoom call. We worked individually, but in this way we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for propper daily meetings.
+We mostly worked at the same time, while being in the same zoom call. We worked individually, but in this way, we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for proper daily meetings.
 
-This sprint we also worked completely separatly at times and we updated each other by updating the project board and with messages in our group chat or the next time we met.
+This sprint we also worked completely separately at times and we updated each other by updating the project board and with messages in our group chat or the next time we met.
 
 On more difficult tasks (there were fewer this sprint) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
 
@@ -261,17 +262,17 @@ On more difficult tasks (there were fewer this sprint) we worked together, to be
 
 We usually organize the work by dividing it in tasks to perform individually.
 
-Unfortunately this has not always been possibile due to the fact that the implementation of some methods involved all the others' job.
+Unfortunately, this has not always been possible due to the fact that the implementation of some methods involved all the others' job.
 
 That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time but it helped us to better understand the work of the others and how to collaborate as a team.
 
-This sprint whe did not have to use the real time collaboration as much, since there were fewer stories that required us to work together in real time.
+This sprint we did not have to use the real time collaboration as much, since there were fewer stories that required us to work together in real time.
 
 ### Scrum prescriptions
 
 As per the first sprint, we had no need for propper daily meetings, since we updated each other in almost real time, and we had no need for a scrum master.
 
-This time the project board has been useful especially for the days in which we did not meet each other on a zoom call but we continued to work on the project. This allowed us to know who was working on what in real time.
+This time the project board has been useful especially for the days in which we did not meet each other on a Zoom call but we continued to work on the project. This allowed us to know who was working on what in real time, re-evaluating its usefulness.
 
 ### Burndown chart
 
@@ -283,15 +284,21 @@ This time the project board has been useful especially for the days in which we 
 
 ### Test cases
 
-Also in this Sprint we used the same testing methodologies as the previous one. We therefore decided to keep the black box testing methodology and focus, as we have done in the earlier phase, on testing the REST endpoints sending HTTP requests.
+Also, in this Sprint we used the same testing methodologies as the previous one. We therefore decided to keep the black box testing methodology and focus, as we have done in the earlier phase, on testing the REST endpoints sending HTTP requests.
 
 For more details on the most important tests we have done during the project: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
 
 General statistics on the tests we have performed in these two sprints:
 
-|  Total tests perfomed |  Classes/Entities tested   |     Lines for tests     |
-|  :------------------: |  :----------------------:  | :---------------------: |
-|          todo          |            13              |          todo           |
+|  Total tests performed |  Classes/Entities tested   |     Lines for tests     |
+|  :-------------------: |  :----------------------:  | :---------------------: |
+|          302           |            13              |          3963           |
+
+Of which, only in this sprint we have performed:
+
+|  Total tests performed |  Classes/Entities tested   |     Lines for tests     |
+|  :-------------------: |  :----------------------:  | :---------------------: |
+|          131           |            4               |          1702           |
 
 ## Product backlog refinement
 
@@ -305,9 +312,9 @@ We have made the following users available with their credentials:
 
 |    Name    |  Surname      |                 Email             |        Password        |   Role    |
 | :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
-|  Mellissa  |  Anderson     |  `mellissa.anderson@outlook.com`  |  `sesamestreet123`     | Secretary |
-|  Kasandra  |  Daniels      |  `kasandra.daniels@gmail.com`     |  `ilovetoridemybike15` | Professor |
-|  Michele   |  Delle Piane  |  `michele.dellepiane@virgilio.it` |  `transistors87`       | Student   |
+|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`    |  `sesamestreet123`     | Secretary |
+|  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
+|  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it`   |  `transistors87`       | Student   |
 
 
 ## Sprint retrospective
