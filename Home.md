@@ -45,7 +45,7 @@ The product idea and the backlog remain the same as before: the only modificatio
 ### Testing environment
 
 * RESTful server: [Node.js](https://nodejs.org/en/) 
-* Both client and server processes are running in [Github Action Ubuntu hosted runner](https://docs.github.com/en/free-pro-team@latest/actions/guides/building-and-testing-nodejs)
+* Both client and server processes are running in [Github Action hosted Ubuntu runners](https://docs.github.com/en/free-pro-team@latest/actions/guides/building-and-testing-nodejs)
 * Test database: [MongoDB](https://www.mongodb.com/)
 * Testing: [Mochajs](https://mochajs.org/)
 * Security: The authentication is implemented using [JWT](https://jwt.io/) web token
@@ -79,7 +79,7 @@ Since [Apiary](https://apiary.io/) does not fully support the OpenAPI 3.0 specif
 
 We decided to use [TypeDoc](http://typedoc.org/) as a tool to generate the documentation of our application, as it runs on Node.js and it is available as an NPM package.
 
-It is easy to define the style of the information which will be displayed on the documentation, as it is able to parse comments expressed in [markdown](https://www.markdownguide.org/), express link to other classes or modules using Symbol References (with the following syntax: _{@link Class}_, so it simple to relate to interfaces or super classes, and useful tags such as _@params_ to express functions' parameters and _@returns_ to explicit the returned data.
+It is easy to define the style of the information which will be displayed on the documentation, as it is able to parse comments expressed in [markdown](https://www.markdownguide.org/), express link to other classes or modules using Symbol References (with the following syntax: _{@link Class}_), so it simple to relate to interfaces or super classes, and useful tags such as _@params_ to express functions' parameters and _@returns_ to explicit the returned data.
 
 #### Generate the project documentation
 
@@ -184,7 +184,7 @@ We decided to use feature branches to work on new features.
 After the feature is complete, we proceed to merge the feature back to master branch.
 If the feature will affect all the other team members' work (e.g. the restyling of a common class) or if the content changed is very little, we decided to work directly on the master branch.
 
-A graphical representation of the branches we used, is the following, : 
+A graphical representation of the branches we used, is the following: 
 
 [[images/branching_strategy.png]]
 
