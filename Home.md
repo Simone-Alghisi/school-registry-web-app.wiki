@@ -1,6 +1,7 @@
 # Introduction
 
 ## Project idea
+
 We need to develop an online service for schools that helps students and teachers keep tracks of marks, lessons and newsletters. We want to deliver both a web version of this service and a client application.
 
 ## Group information
@@ -111,18 +112,17 @@ The last documentation provided is available at the following link: [doc folder]
 
 ### Frontend API requests
 
-Request to the rest API are made by the client using [fetch api](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), with the returned results we used [JQuery](https://jquery.com/) to inject data into the web pages. 
+Request to the rest API are made by the client using [fetch api](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), with the returned results we used [JQuery](https://jquery.com/) to inject data into the web pages, as it is a tool well known by each team member, thus it is suitable to start developing the frontend immediately. 
 
 ### Database
 
 #### Production database
 
-Production data is stored on a remote MongoDB Database ([MongoDB Atlas](https://www.mongodb.com/cloud/atlas)).
+Production data is stored on a remote MongoDB database ([MongoDB Atlas](https://www.mongodb.com/cloud/atlas)) which interacts with the web service via requests to HTTPS endpoints.
 
 #### Test database
 
 In the second sprint we decided to dedicate a database to testing, separating it from the production one. At first, when the application was in early development, it didn't seem like it was an absolute property to have two distinct databases for two different purpose, but, when the tests started to be too many, we found cases where we had false data or removed users which has annoyed us a lot.
-
 
 ### Deploy & Testing
 
@@ -162,7 +162,7 @@ We focused a lot on defining a project structure in a way it is easily maintaina
     * `plugins` contains the JavaScript files for frontend plugins
 * `spec` contains the tests with regard to the backend API. The structure is the same as the `lib` folder.
 
-The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/about/) is written in `oas3.yaml` file, located in root directory of the project folder.
+The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/about/) is written in [`oas3.yaml`](https://github.com/Simone-Alghisi/projectSe2group06/blob/master/oas3.yaml) file, located in root directory of the project folder.
 
 ## Implementation choices
 
@@ -229,7 +229,7 @@ Table: Hours per week per team member (Sprint #2)
 
 |  Lunedì  |  Martedì  |  Mercoledì  |  Giovedì  |  Venerdì  |  Sabato  |  Domenica  |
 | :------: | :------:  | :---------: | :-------: | :-------: | :------: | :--------: |
-|    2     |    1      |      3      |    1      |     3     |    4     |      3     |
+|    2     |    1      |      3      |    1      |     3     |    4     |      4     |
 
 ### Hours we have planned to invest
 
@@ -260,6 +260,29 @@ Table: Hours per week per team member (Sprint #2)
 * `/api/v1/users/:id/communications`
 * `/api/v1/classes`
 * `/api/v1/classes/:id/grades`
+
+### API versioning
+
+We have considered developing a new version of the APIs already defined in the first sprint, however since we are satisfied with the REST methods developed,  
+we have not changed them in the second sprint. We also decided to continue with the first version also for the APIs of the second sprint because they were all new implementations.
+
+### HTTP verbs used
+
+We used the following HTTP verbs
+
+* `(C) - POST` to create a resource 
+* `(R) - GET` to read a resourse
+* `(U) - PATCH` to update a resource
+* `(D) - DELETE` to delete a resource
+
+We decided to use `PATCH` instead of `PUT` to update a resource beacuse the second one is mainly used to completely override a resource (as stated in the REST philosophy), so all the fields should always be specified, instead we wanted to change only some of them. Moreover, `PUT` has the side effect of creating a new resource if the one specified from the client does not exist: given the fact that `POST` is responsible of the creation of resources in the Web Application and, in our opinion, it's safer to let the DB decide the resource ID, we decided to use `PATCH`.
+
+For further information see the following link to the [`RFC5789`](https://tools.ietf.org/html/rfc5789).
+
+The following verbs are also available everywhere and they do not apply to any resource at all
+
+* `OPTIONS` to find out what are the supported HTTP verbs by the web service
+* `HEAD` to fetch only the header information about the resource.
 
 ## Sprints
 * [[Sprint #1|Sprint1]]

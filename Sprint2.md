@@ -211,29 +211,20 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td>None</td>
     </tr>
     <tr>
-      <td rowspan='4'>12</td>
+      <td rowspan='2'>12</td>
       <td>Emanuele</td>
       <td>Update API file with recipient field in communications</td>
       <td>None</td>
-    </tr>
-    <tr>
-      <td>Massimo</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Samuele</td>
-      <td>To do</td>
-      <td>To do</td>
-    </tr>
-    <tr>
-      <td>Simone</td>
-      <td>To do</td>
-      <td>To do</td>
+      <tr>
+      <td>Samuele, Emanuele, Simone, Massimo</td>
+      <td>Fixed refresh tokens errors</td>
+      <td>Various problems with nested asynchronous calls when failing and retrieving the refresh token</td>
     </tr>
     <tr>
       <td>13</td>
-      <td style="text-align:center" colspan='3'>No Data Available</td>
+      <td>Samuele, Emanuele, Simone</td>
+      <td>Fixed refresh tokens errors<br> Fixed npm run test script <br> Fixed deploy.yaml jobs for Github Action tests and deploy </td>
+      <td>Problems running the proper function when the access token expires and the client has to request a new one</td>
     </tr>
     <tr>
       <td>14</td>
@@ -270,7 +261,7 @@ This sprint we did not have to use the real time collaboration as much, since th
 
 ### Scrum prescriptions
 
-As per the first sprint, we had no need for propper daily meetings, since we updated each other in almost real time, and we had no need for a scrum master.
+As per the first sprint, we had no need for proper daily meetings, since we updated each other in almost real time, and we had no need for a scrum master.
 
 This time the project board has been useful especially for the days in which we did not meet each other on a Zoom call but we continued to work on the project. This allowed us to know who was working on what in real time, re-evaluating its usefulness.
 
@@ -303,6 +294,9 @@ Of which, only in this sprint we have performed:
 ## Product backlog refinement
 
 As explained _"Sprint retrospective"_, we completed the user stories selected for the sprint earlier, so we added new ones until we reached our total time goal.
+
+In some cases we modified the user stories in order to facilitate the workload and the implementation: during this sprint we divided the "Check Communication" user story in two different ones with a finer grane; in this way we were able to differentiate in the students communications received from the professors from those received from the secretariat. We also added a user story called "Yourself" to let user retrieve only their data to execute some operations in a safer and more controlled way following the "Principle of Least Privilege". 
+Another one was added to state the effort spent for the debug section for the Refresh Token.
 
 ## Sprint demo 
 

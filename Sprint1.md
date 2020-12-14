@@ -319,6 +319,8 @@ General statistics on the tests we have performed in this sprint:
 Due to problems later explained in the section _"Sprint retrospective"_, we had to remove some user stories from the sprint backlog.
 We finished all the stories that we started during the sprint.
 
+We added a reengineering task for the database. Initially it was composed of solely hard-coded varaibles, after the code refactoring we used MongoDB hosted on Atlas.
+
 ## Sprint demo 
 
 The sprint demo was performed with the professors and the system, deployed on Heroku, answered correctly to the requests sent. The resources which were tested are related to the secretariat and in particular to the creation and the mantainment of users (student, professor, secretary) and classes. 
