@@ -25,7 +25,10 @@ Link to [Heroku](https://project-se-2-group-06.herokuapp.com/)
 Link to [Apiary](https://projectse2group062.docs.apiary.io/#)
 
 ## Changes or additions to the milestone document
-The product idea and the backlog remain the same as before: the only modification is related to the estimate of the user stories implemented in both the two sprints due to our inexperience in working with agile methodologies such as [Scrum](https://www.infoq.com/minibooks/Scrum_Primer/). 
+
+The project idea remains the same as before, while the product backlog changed during the sprints, especially:
+* the estimate of the user stories, due to our inexperience in working with agile methodologies such as [Scrum](https://www.infoq.com/minibooks/Scrum_Primer/)
+* the number of user stories, some were added because already existing ones were refined in a finer grain
 
 ## Architecture
 
@@ -122,7 +125,7 @@ Production data is stored on a remote MongoDB database ([MongoDB Atlas](https://
 
 #### Test database
 
-In the second sprint we decided to dedicate a database to testing, separating it from the production one. At first, when the application was in early development, it didn't seem like it was an absolute property to have two distinct databases for two different purpose, but, when the tests started to be too many, we found cases where we had false data or removed users which has annoyed us a lot.
+In the second sprint we decided to dedicate a database to testing, separating it from the production one. At first, when the application was in early development, it didn't seem like it was an absolute priority to have two distinct databases for two different purpose, but, when the tests started to be too many, we found cases where we had false data or removed users which has annoyed us a lot.
 
 ### Deploy & Testing
 
@@ -130,7 +133,7 @@ Deploy on the Heroku platform and Testing are performed through [GitHub Actions]
 
 The configuration of the actions are specified in the [deploy.yml](https://github.com/Simone-Alghisi/projectSe2group06/blob/master/.github/workflows/deploy.yml) file.
 
-Every time you push on the branch master or a pull request on the same one the action will perform the following job:
+Every time you push on the branch master or open a pull request on the same one the action will perform the following job:
 
 1. Test job
 
@@ -174,7 +177,7 @@ The API documentation using [OpenAPI 3.0](https://swagger.io/docs/specification/
 ### Frontend
 
 * We decided to use the `JQuery` JavaScript library to develop the frontend scripts
-* We decided to use the `Bootstrap` CSS framework for the style of the web pages
+* We decided to use the `Bootstrap` and `Semantic UI` CSS frameworks for the style of the web pages
 * As the aim of the project is to create a RESTful web service, all requests to it have been implemented with a `fetch` request.
 
 ## Branching strategy
@@ -243,13 +246,13 @@ Table: Hours per week per team member (Sprint #2)
 
 |  Expected  |  Actual  |
 | :--------: | :------: |
-|     97     |   98     |
+|    103     |   141    |
 
 #### With a total of
 
 |  Expected  |  Actual  |
 | :--------: | :------: |
-|     248    |    248   |
+|    254     |   291    |
 
 ## RESTful API endpoints
 
@@ -263,7 +266,7 @@ Table: Hours per week per team member (Sprint #2)
 
 ### API versioning
 
-We have considered developing a new version of the APIs already defined in the first sprint, however since we are satisfied with the REST methods developed,  
+We have considered developing a new version of the APIs already defined in the first sprint, however since we were satisfied with the REST methods developed,
 we have not changed them in the second sprint. We also decided to continue with the first version also for the APIs of the second sprint because they were all new implementations.
 
 ### HTTP verbs used
@@ -271,11 +274,11 @@ we have not changed them in the second sprint. We also decided to continue with 
 We used the following HTTP verbs
 
 * `(C) - POST` to create a resource 
-* `(R) - GET` to read a resourse
+* `(R) - GET` to read a resource
 * `(U) - PATCH` to update a resource
 * `(D) - DELETE` to delete a resource
 
-We decided to use `PATCH` instead of `PUT` to update a resource beacuse the second one is mainly used to completely override a resource (as stated in the REST philosophy), so all the fields should always be specified, instead we wanted to change only some of them. Moreover, `PUT` has the side effect of creating a new resource if the one specified from the client does not exist: given the fact that `POST` is responsible of the creation of resources in the Web Application and, in our opinion, it's safer to let the DB decide the resource ID, we decided to use `PATCH`.
+We decided to use `PATCH` instead of `PUT` to update a resource because the second one is mainly used to completely override a resource (as stated in the REST philosophy), so all the fields should always be specified, instead we wanted to change only some of them. Moreover, `PUT` has the side effect of creating a new resource if the one specified from the client does not exist: given the fact that `POST` is responsible of the creation of resources in the Web Application and, in our opinion, it's safer to let the DB decide the resource ID, we decided to use `PATCH`.
 
 For further information see the following link to the [`RFC5789`](https://tools.ietf.org/html/rfc5789).
 

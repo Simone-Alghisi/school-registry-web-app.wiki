@@ -1,12 +1,14 @@
 # Sprint #1
 
 ## Brief description 
-The goal of the sprint is to implement the main feature of the secrariat in order to use them later to create, edit, and so on, users and classes of the system. This kind of decision is due to the fact that later on the usage of this methods will permit the implementation of other pages more related to other type of users (students/professors). 
 
+The goal of the sprint is to implement the main feature of the secretariat in order to use them later to create, edit, and so on, users and classes of the system. This kind of decision is due to the fact that later on the usage of this methods will permit the implementation of other pages more related to other type of users (students/professors). We will start with a hard-coded database to begin with the implementation and as soon as we will have the basic knowledge to use MongoDB we will migrate to it.
 
 ## Sprint
 
 ### Planning
+
+In the Sprint Planning we have defined:
 
 Link to the [Sprint #1 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=2146504362) 
 
@@ -61,7 +63,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
     <tr>
       <td>Simone</td>
       <td>REST method for insert user <br> Search user UI page</td>
-      <td>Problems undertanding js Promises</td>
+      <td>Problems understanding js Promises</td>
     </tr>
     <tr>
       <td rowspan='4'>5</td>
@@ -266,21 +268,27 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
 
 #### Team working
 
-We generally worked at the same time, while being in the same zoom call. We worked individually, but in this way, we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for proper daily meetings.
+We generally worked at the same time, while being in the same Zoom call. We worked individually, but in this way, we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for proper daily meetings.
 On more difficult tasks (usually when we started something completely new) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
+It was possible to keep up to date the work of each team member thanks to our [Telegram](https://telegram.org/) group and see the changes on the commits in the [Git](https://git-scm.com/) distributed versioning system.
 
 #### Team organization
 
 We usually organize the work by dividing it in tasks to perform individually.
 
 Unfortunately, this has not always been possibile due to the fact that the implementation of some methods involved all the others' job.
-That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time but it helped us to better understand the work of the others and how to collaborate as a team.
+That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time, but it helped us to better understand the work of the others and how to collaborate as a team.
+
+Whenever a team member has finished a task, and the others have no sever issues, he marks his name beside the next item he wants to perform in the Sprint Backlog. This way everyone has an overall vision of the project activities.
 
 ### Scrum prescriptions
 
-There was no need for a proper daily scrum meeting since we were working at the same time. This meant that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them.
+There was no need for a proper daily scrum meeting since we were working at the same time. This meant that at any time we knew what tasks other members were doing, the major problems they encountered and how they managed to solve them. However, everyday each team member has updated the table above answering to the questions of the Daily Scrum Meeting:
 
-We didn't need to designate a scrum master because we know each other and we have had the opportunity to work together in the past, that's the reason why there's not designated leader among us.
+* What has been accomplished since the last meeting?
+* What obstacles are in the way?
+
+We didn't need to designate a Scrum Master because we know each other and we have had the opportunity to work together in the past: we have promised ourselves to adopt the prescriptions of the Scrum methodology to the best of our abilities.
 
 No one of us have a past experience with Scrum.
 
@@ -294,7 +302,7 @@ No one of us have a past experience with Scrum.
 
 ### Test cases
 
-The software testing method that we decided to use is the black box testing. We decided to focus more on testing the REST endpoints sending HTTP requests with different inputs specifying the expected results. 
+The software testing method that we decided to use is the black box testing with both Equivalence Partitioning and Boundary value analysis techniques. We decided to focus more on testing the REST endpoints sending HTTP requests with different inputs specifying the expected results. 
 
 Tests are defined using Mochajs and Chai.
 
@@ -313,17 +321,22 @@ General statistics on the tests we have performed in this sprint:
 |  :-------------------: |  :---------------------:  | :---------------------: |
 |          171           |            9              |          2261           |
 
+#### Sprint #1 test coverage
+
+[[images/Test_sprint_1.png]]
+
+<!---
+![Sprint #1 coverage](images/Test_sprint_1.png)
+-->
+
 
 ## Product backlog refinement
 
-Due to problems later explained in the section _"Sprint retrospective"_, we had to remove some user stories from the sprint backlog.
-We finished all the stories that we started during the sprint.
-
-We added a reengineering task for the database. Initially it was composed of solely hard-coded varaibles, after the code refactoring we used MongoDB hosted on Atlas.
+Due to problems explained in the  _"Sprint retrospective"_, we'll add a user story to test more in depth about the behaviour of the refresh tokens. 
 
 ## Sprint demo 
 
-The sprint demo was performed with the professors and the system, deployed on Heroku, answered correctly to the requests sent. The resources which were tested are related to the secretariat and in particular to the creation and the mantainment of users (student, professor, secretary) and classes. 
+The sprint demo was performed with the professors and the system, deployed on Heroku, answered correctly to the requests sent. The resources which were tested are related to the secretariat and in particular to the creation and the maintainment of users (student, professor, secretary) and classes. 
 
 The application can be accessed from this link: [Project demo](https://project-se-2-group-06.herokuapp.com/)
 
@@ -331,18 +344,66 @@ We have made the following users available with their credentials:
 
 |    Name    |  Surname      |                 Email             |        Password        |   Role    |
 | :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
-|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`  |  `sesamestreet123`     | Secretary |
+|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`    |  `sesamestreet123`     | Secretary |
 |  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
-|  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it` |  `transistors87`       | Student   |
+|  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it`   |  `transistors87`       | Student   |
+
+### How to demo offline
+
+#### Get started with the project
+
+Clone the repository on your machine
+
+```bash=
+git clone https://github.com/Simone-Alghisi/projectSe2group06.git
+```
+
+Move inside the `projectSe2group06` folder
+
+```bash=
+cd projectSe2group06
+```
+
+Install npm dependencies and transpile the TypeScript code
+
+```bash=
+npm install
+```
+
+Create the `.env` containing the environment variables defined in the `.env.sample` file:
+
+* `PORT`, port of the Node.js web service process
+* `MONGODB_URI`, MongoDB uri containing the credentials for the production database
+* `MONGODB_TEST_URI`, MongoDB uri containing the credentials for the testing database (only if you want to run the tests)
+* `JWT_SECRET`, JWT secret key for the accessToken signature
+* `JWT_REFRESH_SECRET` JWT secret key for the refreshToken signature
+
+An example of the file is the following
+
+```bash=
+PORT=8080
+MONGODB_URI=mongodb://[username:password@]127.0.0.1:27017/db
+MONGODB_TEST_URI=mongodb://[test_username:test_password@]127.0.0.1:27017/db_test
+JWT_SECRET=<jwt access token secret>
+JWT_REFRESH_SECRET=<jwt refresh token secret>
+```
+
+#### Run the application
+
+Run the following command inside the `projectSe2group06` folder
+
+```bash=
+npm run start
+```
 
 ## Sprint retrospective
 
-Except for the documentation and testing tasks, we underestimated the hours needed, especially for the first time of doing certain tasks (which we also did together and took more time). 
+Except for the documentation and testing tasks, we underestimated the hours needed, especially for the first time of doing certain tasks (which we also did together and took more time). Because of that, the number of user stories was reduced and some of that were postponed to the following sprint. We are conscious of the fact that this is not a good practice, but we'll use what we learnt about estimate stories for the next sprint. 
 
-Only few tasks near the end of the sprint were overestimated.
+Only few tasks near the end of the sprint were overestimated: the project structure helped us to work more quickly with some of the methods/functions after they were already implemented once. 
 
-When we "migrated" from the hard-coded variables to the db we had to add a new task to the sprint backlog, and it took us a lot of time, due to many issues encountered during the migration and the time needed to learn how to send and retrieve data from the database using mongoose.
+The "migration" from the hard-coded variables to the database took us a lot of time, due to many issues encountered to learn how to send and retrieve data from the database using mongoose.
 
 Due to these necessities we had to increase the total amount of hours for the project.
 
-We updated the project kanban throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what task and if the task was completed/done. In addition to that we were almost always in a zoom call, so we had even another way to know the tasks in progress and the relative problems.
+We updated the Scrum Board throughout the whole sprint, but we felt it was a burden rather than a useful tool. This is probably due to the fact that we updated the sprint backlog in such a way that allowed us to know which member was doing what task and if the task was completed/done. In addition to that we were almost always in a zoom call, so we had even another way to know the tasks in progress and the relative problems.

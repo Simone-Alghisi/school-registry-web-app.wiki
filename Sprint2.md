@@ -2,9 +2,16 @@
 
 ## Brief description 
 
-The goal of the sprint is to implement the management of grades, so that the professors can assign grades to students of their class and the students can see the list of their grades.
+The goal of the sprint is to implement the management of grades and communications. This way the professors will be able to assign grades to students of their class and the students will be able to see the list of their grades. The secretaries will be able to send communications to students and professors, and see those sent by any secretary. The students and the professors will be able to read the received communications.
 
-## Links
+## Sprint
+
+### Planning
+
+In the Sprint Planning we have defined:
+
+In some cases we modified the user stories in order to facilitate the workload and the implementation: during this sprint we divided the "Check Communication" user story in two different ones with a finer grane; in this way we were able to differentiate, in the students, communications received from the professors from those received from the secretariat. 
+We also added a user story called "Yourself" to let user retrieve only their data to execute some operations in a safer and more controlled way following the "Principle of Least Privilege".
 
 Link to the [Sprint #2 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925)
 
@@ -145,7 +152,7 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
       <td rowspan='5'>8</td>
       <td>Emanuele, Samuele</td>
       <td>Get and get by id communication API design </br> Added rest methods to get the communications received and to get by id a single communication received <br> Added rest method to get the communications sent by the secretaries and to get by id a single communication sent </td>
-      <td>How to handle the differences between sent communications for by secretary and received comunications for other users</td>
+      <td>How to handle the differences between sent communications for by secretary and received communications for other users</td>
     </tr>
     <tr>
       <td>Massimo</td>
@@ -245,9 +252,11 @@ Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/
 
 We mostly worked at the same time, while being in the same zoom call. We worked individually, but in this way, we were able to easily know what the other members were doing and the problems they encountered at any given time. Because of this we did not have a real need for proper daily meetings.
 
-This sprint we also worked completely separately at times and we updated each other by updating the project board and with messages in our group chat or the next time we met.
+This sprint we also worked completely separately at times and we notified each other by updating the project board and with messages in our Telegram group chat.
 
 On more difficult tasks (there were fewer this sprint) we worked together, to better understand them and to be at the same level as each other. This allowed us to be able to continue individually in the later steps.
+
+Whenever a team member has finished a task, and the others have no sever issues, he marks his name beside the next item he wants to perform in the Sprint Backlog and moves the item from the To Do column to the Ongoing one in the Scrum Board. This way everyone has an overall vision of the project activities in a better way than the previous sprint.
 
 #### Team organization
 
@@ -255,15 +264,15 @@ We usually organize the work by dividing it in tasks to perform individually.
 
 Unfortunately, this has not always been possible due to the fact that the implementation of some methods involved all the others' job.
 
-That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time but it helped us to better understand the work of the others and how to collaborate as a team.
+That is the reason why, there were times where we used to work all together in the same Visual Studio Code session. This took us a lot of time, but it helped us to better understand the work of the others and how to collaborate as a team.
 
 This sprint we did not have to use the real time collaboration as much, since there were fewer stories that required us to work together in real time.
 
 ### Scrum prescriptions
 
-As per the first sprint, we had no need for proper daily meetings, since we updated each other in almost real time, and we had no need for a scrum master.
+As per the first sprint, we had no need for proper daily meetings, since we updated each other in almost real time.
 
-This time the project board has been useful especially for the days in which we did not meet each other on a Zoom call but we continued to work on the project. This allowed us to know who was working on what in real time, re-evaluating its usefulness.
+This time the Scrum Board has been useful, especially for the days in which we did not meet each other on a Zoom call but we continued to work on the project. This allowed us to know who was working on what in real time, re-evaluating its usefulness.
 
 ### Burndown chart
 
@@ -291,12 +300,18 @@ Of which, only in this sprint we have performed:
 |  :-------------------: |  :----------------------:  | :---------------------: |
 |          131           |            4               |          1702           |
 
+#### Sprint #2 test coverage
+
+[[images/Test_sprint_2.png]]
+
+<!---
+![Sprint #2 coverage](images/Test_sprint_2.png)
+-->
+
+
 ## Product backlog refinement
 
-As explained _"Sprint retrospective"_, we completed the user stories selected for the sprint earlier, so we added new ones until we reached our total time goal.
-
-In some cases we modified the user stories in order to facilitate the workload and the implementation: during this sprint we divided the "Check Communication" user story in two different ones with a finer grane; in this way we were able to differentiate in the students communications received from the professors from those received from the secretariat. We also added a user story called "Yourself" to let user retrieve only their data to execute some operations in a safer and more controlled way following the "Principle of Least Privilege". 
-Another one was added to state the effort spent for the debug section for the Refresh Token.
+As explained in _"Sprint retrospective"_, we'll add again for the following sprints a user story about testing refresh tokens in order to verify their behaviour (because normal test case wouldn't work).
 
 ## Sprint demo 
 
@@ -310,12 +325,58 @@ We have made the following users available with their credentials:
 |  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
 |  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it`   |  `transistors87`       | Student   |
 
+### How to demo offline
+
+#### Get started with the project
+
+Clone the repository on your machine
+
+```bash=
+git clone https://github.com/Simone-Alghisi/projectSe2group06.git
+```
+
+Move inside the `projectSe2group06` folder
+
+```bash=
+cd projectSe2group06
+```
+
+Install npm dependencies and transpile the TypeScript code
+
+```bash=
+npm install
+```
+
+Create the `.env` containing the environment variables defined in the `.env.sample` file:
+
+* `PORT`, port of the Node.js web service process
+* `MONGODB_URI`, MongoDB uri containing the credentials for the production database
+* `MONGODB_TEST_URI`, MongoDB uri containing the credentials for the testing database (only if you want to run the tests)
+* `JWT_SECRET`, JWT secret key for the accessToken signature
+* `JWT_REFRESH_SECRET` JWT secret key for the refreshToken signature
+
+An example of the file is the following
+
+```bash=
+PORT=8080
+MONGODB_URI=mongodb://[username:password@]127.0.0.1:27017/db
+MONGODB_TEST_URI=mongodb://[test_username:test_password@]127.0.0.1:27017/db_test
+JWT_SECRET=<jwt access token secret>
+JWT_REFRESH_SECRET=<jwt refresh token secret>
+```
+
+#### Run the application
+
+Run the following command inside the `projectSe2group06` folder
+
+```bash=
+npm run start
+```
 
 ## Sprint retrospective
 
 This sprint we tried to make a better estimate for the hors needed. Since in the last sprint we underestimated the time, we made estimates with more hours.
 
-These estimates were such that we did not have to remove stories. On the contrary we overestimated the time needed to complete the stories, and so we were able to add three new stories. 
+Unfortunately, we underestimated the time needed for testing out refresh tokens: for this reason, we needed to use more than the 70% of the planned hours to fix the problems related to that issue.
 
-The stories we added were not part of the initial sprint goal.
-We added stories for the implementation of the sending, receiving and viewing of communications.
+Aside from that, we are really proud of the Yourself resource because we were able to give users access to some resources in a safer way.
