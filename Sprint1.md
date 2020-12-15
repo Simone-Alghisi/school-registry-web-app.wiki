@@ -350,6 +350,12 @@ We have made the following users available with their credentials:
 
 ### How to demo offline
 
+#### Disclaimer
+
+Since user registration can only be performed by a secretary who has to be logged into the system and, in the first place, no users are provided, we recommend to use the application available at the following [Heroku link](https://project-se-2-group-06.herokuapp.com/) with the users in the table above.
+
+Otherwise it is possibile to use the [Postman client application](https://www.postman.com/) to create the user, who needs to be compliant with the specification defined in the [`oas3.yaml`](https://github.com/Simone-Alghisi/projectSe2group06/blob/master/oas3.yaml) API documentation file, by performing a POST request at the `/api/v1/users`, after commenting/deleting the `jwtMiddleware.validateJWT` and the ` userMiddleware.onlySecretaryNeedsToDoThis` line (respectively lines 67 and 68), in the `user.route.ts` file in order to avoid the JWT token check.
+
 #### Get started with the project
 
 Clone the repository on your machine
