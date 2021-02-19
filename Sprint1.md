@@ -10,7 +10,7 @@ The goal of the sprint is to implement the main feature of the secretariat in or
 
 In the Sprint Planning we have defined:
 
-Link to the [Sprint #1 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=2146504362) 
+Sprint #1 backlog
 
 Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/projects/1)
 
@@ -313,8 +313,6 @@ Every test case is identified by `it('<brief sentence of what should happen on s
 
 For a cleaner and more understandable code we decided to have a single test (e.g. expect clause) in each it case.
 
-For more details on the most important tests we have done: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
-
 General statistics on the tests we have performed in this sprint:
 
 |  Total tests performed |  Classes/Entities tested  |     Lines for tests     |
@@ -344,7 +342,7 @@ We have made the following users available with their credentials:
 
 |    Name    |  Surname      |                 Email             |        Password        |   Role    |
 | :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
-|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`    |  `sesamestreet123`     | Secretary |
+|  Mellissa  |  Anderson     |  `mellissa.andersonn@scuole.it`   |  `***************`     | Secretary |
 |  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
 |  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it`   |  `transistors87`       | Student   |
 

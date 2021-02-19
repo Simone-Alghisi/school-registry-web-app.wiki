@@ -13,7 +13,7 @@ In the Sprint Planning we have defined:
 In some cases we modified the user stories in order to facilitate the workload and the implementation: during this sprint we divided the "Check Communication" user story in two different ones with a finer grane; in this way we were able to differentiate, in the students, communications received from the professors from those received from the secretariat. 
 We also added a user story called "Yourself" to let user retrieve only their data to execute some operations in a safer and more controlled way following the "Principle of Least Privilege".
 
-Link to the [Sprint #2 backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit#gid=57982925)
+Sprint #2 backlog
 
 Link to the [Project board](https://github.com/Simone-Alghisi/projectSe2group06/projects/2)
 
@@ -286,8 +286,6 @@ This time the Scrum Board has been useful, especially for the days in which we d
 
 Also, in this Sprint we used the same testing methodologies as the previous one. We therefore decided to keep the black box testing methodology and focus, as we have done in the earlier phase, on testing the REST endpoints sending HTTP requests.
 
-For more details on the most important tests we have done during the project: [tests spreadsheet](https://docs.google.com/spreadsheets/d/1GCwq60ZAQB3shplJtdZ9hUAUVttvEVjV925kiTqvsDs/edit?usp=sharing)
-
 General statistics on the tests we have performed in these two sprints:
 
 |  Total tests performed |  Classes/Entities tested   |     Lines for tests     |
@@ -321,7 +319,7 @@ We have made the following users available with their credentials:
 
 |    Name    |  Surname      |                 Email             |        Password        |   Role    |
 | :--------: |  :----------: |  :-----------------------------:  | :--------------------: | :-------: |
-|  Mellissa  |  Anderson     |  `mellissa.anderson@scuole.it`    |  `sesamestreet123`     | Secretary |
+|  Mellissa  |  Anderson     |  `mellissa.andersonn@scuole.it`   |  `***************`     | Secretary |
 |  Kasandra  |  Daniels      |  `kasandra.daniels@scuole.it`     |  `ilovetoridemybike15` | Professor |
 |  Michele   |  Delle Piane  |  `michele.dellepiane@scuole.it`   |  `transistors87`       | Student   |
 
@@ -381,7 +379,7 @@ npm run start
 
 ## Sprint retrospective
 
-This sprint we tried to make a better estimate for the hors needed. Since in the last sprint we underestimated the time, we made estimates with more hours.
+This sprint we tried to make a better estimate for the hours needed. Since in the last sprint we underestimated the time, we made estimates with more hours.
 
 Unfortunately, we underestimated the time needed for testing out refresh tokens: for this reason, we needed to use more than the 70% of the planned hours to fix the problems related to that issue.
 

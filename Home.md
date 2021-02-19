@@ -9,16 +9,14 @@ We need to develop an online service for schools that helps students and teacher
 ### Group ID: #6
 
 ### Team members:
-* Emanuele Beozzo, 201637, [emanuelebeozzo](https://github.com/emanuelebeozzo)
-* Massimo Rizzoli, 202691, [massimo-rizzoli](https://github.com/massimo-rizzoli)
-* Samuele Bortolotti, 201647, [samuelebortolotti](https://github.com/samuelebortolotti)
-* Simone Alghisi, 202077, [Simone-Alghisi](https://github.com/Simone-Alghisi)
+* Emanuele Beozzo, [emanuelebeozzo](https://github.com/emanuelebeozzo)
+* Massimo Rizzoli, [massimo-rizzoli](https://github.com/massimo-rizzoli)
+* Samuele Bortolotti, [samuelebortolotti](https://github.com/samuelebortolotti)
+* Simone Alghisi, [Simone-Alghisi](https://github.com/Simone-Alghisi)
 
 ## Links 
 
 Link to the [Github repository](https://github.com/Simone-Alghisi/projectSe2group06)
-
-Link to [sprint backlog spreadsheet](https://docs.google.com/spreadsheets/d/1qUEpVYIuD948xoNwI9f03f33_-szTGguLdX8X1WzfhQ/edit?usp=sharing) 
 
 Link to [Heroku](https://project-se-2-group-06.herokuapp.com/)
 
@@ -111,8 +109,6 @@ npm run typedoc
 ```
 All comments referring to the implemented methods will be available in the newly generated `doc` folder, in the form of HTML files, easily accessible from the browser.
 
-The last documentation provided is available at the following link: [doc folder](https://drive.google.com/drive/folders/1A8rBZXOQQPVFS-YDFk3-bx60jCQdKhLy) by downloading its content and opening the `index.html`.
-
 ### Frontend API requests
 
 Request to the rest API are made by the client using [fetch api](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API), with the returned results we used [JQuery](https://jquery.com/) to inject data into the web pages, as it is a tool well known by each team member, thus it is suitable to start developing the frontend immediately. 
@@ -197,12 +193,12 @@ A graphical representation of the branches we used, is the following:
 
 ### Developer team
 
-|  Name    |  Surname   |     Github          |  Matricola |
-| :-----:  | :--------: | :-----------------: | :--------: |
-| Emanuele | Beozzo     | `emanuelebeozzo`    | **201637** |
-| Massimo  | Rizzoli    | `massimo-rizzoli`   | **202691** |
-| Samuele  | Bortolotti | `samuelebortolotti` | **201647** |
-| Simone   | Alghisi    | `Simone-Alghisi`    | **202077** |
+|  Name    |  Surname   |     Github          |
+| :-----:  | :--------: | :-----------------: |
+| Emanuele | Beozzo     | `emanuelebeozzo`    |
+| Massimo  | Rizzoli    | `massimo-rizzoli`   |
+| Samuele  | Bortolotti | `samuelebortolotti` |
+| Simone   | Alghisi    | `Simone-Alghisi`    |
 
 ## Definition of Done:
 
